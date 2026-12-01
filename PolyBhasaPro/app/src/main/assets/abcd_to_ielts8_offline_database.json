@@ -1,0 +1,4232 @@
+{
+  "app_metadata": {
+    "app_name": "PolyBhasa Pro: ABCD to IELTS 8",
+    "target_audience": "Nepali, Hindi & Global Learners (ABCD/A1 up to IELTS 8.0 / PTE 79+)",
+    "lightweight_mode": true,
+    "splash_duration_ms": 600,
+    "theme_palette": {
+      "primary_gradient": [
+        "#0284C7",
+        "#06B6D4",
+        "#14B8A6"
+      ],
+      "accent_turquoise": "#2DD4BF",
+      "deep_ocean_blue": "#0F172A"
+    },
+    "daily_goal_minutes": 60,
+    "theme_options": {
+      "TURQUOISE": {
+        "name": "Turquoise",
+        "primary": "#0D9488",
+        "primary_dark": "#0F766E",
+        "accent": "#14B8A6",
+        "soft_surface": "#F0FDFA",
+        "on_primary": "#FFFFFF"
+      },
+      "BLUE": {
+        "name": "Blue",
+        "primary": "#0284C7",
+        "primary_dark": "#0369A1",
+        "accent": "#0EA5E9",
+        "soft_surface": "#F0F9FF",
+        "on_primary": "#FFFFFF"
+      }
+    },
+    "default_theme": "TURQUOISE",
+    "powered_by": "Powered by InfoGiant Pte Ltd"
+  },
+  "proficiency_tiers": [
+    {
+      "tier_id": "T1_ABCD_BASIC",
+      "level_name": "Tier 1: ABCD to Basic Survival (A1)",
+      "ielts_equiv": "0.0 - 3.5",
+      "pte_equiv": "10 - 29",
+      "description": "Alphabet sounds, Devanagari pronunciation bridge, SVO sentence order, To-Be verbs, and everyday survival words.",
+      "recommended_weeks": 2,
+      "core_focus": [
+        "SVO vs SOV word order",
+        "Am/Is/Are & Do/Does",
+        "Pronunciation (V/W, TH, S/SH, Silent E)",
+        "High-frequency daily words"
+      ]
+    },
+    {
+      "tier_id": "T2_PRE_INTERMEDIATE",
+      "level_name": "Tier 2: Pre-Intermediate / Conversational Base (A2-B1)",
+      "ielts_equiv": "4.0 - 5.0",
+      "pte_equiv": "30 - 42",
+      "description": "Past, Present, and Future tenses, modal verbs, prepositions, connectors, and practical daily communication.",
+      "recommended_weeks": 4,
+      "core_focus": [
+        "Simple Past vs Present Perfect",
+        "Will vs Going to",
+        "Modals (can, could, should, must)",
+        "250+ Step-Above-Basic words"
+      ]
+    },
+    {
+      "tier_id": "T3_INTERMEDIATE_IELTS6",
+      "level_name": "Tier 3: Intermediate / IELTS 5.5 - 6.5 Band Builder (B1+-B2)",
+      "ielts_equiv": "5.5 - 6.5",
+      "pte_equiv": "43 - 58",
+      "description": "Conditionals, passive voice, relative clauses, cohesive devices, academic/workplace vocabulary, and structured responses.",
+      "recommended_weeks": 4,
+      "core_focus": [
+        "Conditionals & Passive Voice",
+        "Cohesive connectors (however, therefore, whereas)",
+        "Paraphrasing & Task 1/2 templates",
+        "Band 6.5 vocabulary"
+      ]
+    },
+    {
+      "tier_id": "T4_UPPER_IELTS7_8",
+      "level_name": "Tier 4: Upper-Intermediate to IELTS 7.5 - 8.0+ Mastery (B2+-C1)",
+      "ielts_equiv": "7.0 - 8.5",
+      "pte_equiv": "59 - 79+",
+      "description": "Nuanced register, inversion/hedging, idiomatic & precision vocabulary, complex sentence variety, and error-free accuracy.",
+      "recommended_weeks": 6,
+      "core_focus": [
+        "Complex clauses, inversion & hedging",
+        "Precision & academic collocations",
+        "Band 8 lexical & grammatical range",
+        "Timing & self-correction drills"
+      ]
+    }
+  ],
+  "diagnostic_mock_test": [
+    {
+      "q_id": "diag_1",
+      "band_weight": 3.5,
+      "skill": "Grammar & Word Order",
+      "question": "Choose the grammatically natural English sentence:",
+      "options": [
+        "Yesterday market I went.",
+        "I went to the market yesterday.",
+        "I go to the market yesterday.",
+        "Yesterday I am go market."
+      ],
+      "correct_index": 1,
+      "explanation": "English uses Subject + Verb + Object/Place/Time, and finished past actions take Simple Past ('went')."
+    },
+    {
+      "q_id": "diag_2",
+      "band_weight": 4.5,
+      "skill": "Tenses (Past vs Present Perfect)",
+      "question": "She ________ in this company since 2022.",
+      "options": [
+        "works",
+        "worked last year",
+        "has worked",
+        "is work"
+      ],
+      "correct_index": 2,
+      "explanation": "'Since 2022' marks a starting point continuing up to now -> Present Perfect ('has worked')."
+    },
+    {
+      "q_id": "diag_3",
+      "band_weight": 5.5,
+      "skill": "Conditionals & Connectors",
+      "question": "________ the traffic was heavy, we arrived before the deadline.",
+      "options": [
+        "Although",
+        "Despite",
+        "Therefore",
+        "Unless"
+      ],
+      "correct_index": 0,
+      "explanation": "'Although' introduces a full clause (subject + verb: 'the traffic was heavy') showing contrast."
+    },
+    {
+      "q_id": "diag_4",
+      "band_weight": 6.5,
+      "skill": "Vocabulary & Paraphrasing (IELTS Band 6.5)",
+      "question": "Which word best replaces 'very big and important' in a formal report?",
+      "options": [
+        "tiny",
+        "significant",
+        "awkward",
+        "temporary"
+      ],
+      "correct_index": 1,
+      "explanation": "'Significant' is a precise IELTS Band 6.5+ word meaning important or noticeable."
+    },
+    {
+      "q_id": "diag_5",
+      "band_weight": 7.5,
+      "skill": "Advanced Grammar & Nuance (IELTS Band 7.5-8.0)",
+      "question": "Rarely ________ such a sharp decline in monthly expenses.",
+      "options": [
+        "we have seen",
+        "have we seen",
+        "we saw",
+        "did we saw"
+      ],
+      "correct_index": 1,
+      "explanation": "Starting a sentence with a negative/limiting adverb like 'Rarely' triggers subject-auxiliary inversion ('have we seen')."
+    },
+    {
+      "q_id": "diag_6",
+      "band_weight": 8,
+      "skill": "Band 8 Lexical Precision & Hedging",
+      "question": "Which sentence demonstrates Band 8 hedging and precision?",
+      "options": [
+        "Strict laws always stop all pollution immediately.",
+        "Stricter regulations tend to mitigate emissions, provided enforcement remains consistent.",
+        "Laws are good for pollution very much.",
+        "If laws come, pollution is going to finish."
+      ],
+      "correct_index": 1,
+      "explanation": "'Tend to mitigate' + 'provided enforcement remains consistent' shows nuanced Band 8 academic precision without overgeneralization."
+    }
+  ],
+  "ielts_pte_progression_paths": [
+    {
+      "path_id": "ielts_5_to_6",
+      "exam": "IELTS",
+      "start_score": "5.0",
+      "target_score": "6.0",
+      "feasible_window": "4 to 8 Weeks (1 hr/day)",
+      "daily_blueprint": "20m Tense & Sentence Accuracy + 20m Topic Vocabulary & Paraphrasing + 10m Task 1/2 Structure + 10m Speaking Fluency (no long pauses).",
+      "key_upgrade": "Eliminate basic verb-tense/agreement errors, use clear connectors (however, moreover, as a result), and speak at length without frequent hesitation."
+    },
+    {
+      "path_id": "ielts_6_to_7",
+      "exam": "IELTS",
+      "start_score": "6.0",
+      "target_score": "7.0",
+      "feasible_window": "6 to 10 Weeks (1 hr/day)",
+      "daily_blueprint": "15m Complex Clauses & Conditionals + 20m Band 7 Collocations & Less Common Lexis + 15m Cohesive Writing + 10m Idiomatic/Natural Speaking.",
+      "key_upgrade": "Replace repetitive words with accurate collocations, vary sentence structures naturally, and give well-developed examples."
+    },
+    {
+      "path_id": "ielts_7_to_8",
+      "exam": "IELTS",
+      "start_score": "7.0",
+      "target_score": "8.0",
+      "feasible_window": "8 to 12 Weeks (1 hr/day)",
+      "daily_blueprint": "15m Error-Free Accuracy & Inversion/Hedging + 20m Band 8 Academic/Nuanced Vocabulary + 15m Band 8 Argument Precision + 10m Pronunciation & Stress.",
+      "key_upgrade": "Near-zero grammatical slips, precise word choice across abstract topics, natural intonation/stress, and clear position control."
+    },
+    {
+      "path_id": "pte_35_to_50",
+      "exam": "PTE Academic",
+      "start_score": "35",
+      "target_score": "50",
+      "feasible_window": "4 to 6 Weeks (1 hr/day)",
+      "daily_blueprint": "20m Read Aloud & Pronunciation Clarity + 15m Grammar & Fill-in-the-Blanks + 15m Summarize Spoken/Written Text + 10m Speaking Pace.",
+      "key_upgrade": "Smooth oral fluency, clear consonant/vowel articulation, and grammar accuracy in reading/writing blanks."
+    },
+    {
+      "path_id": "pte_50_to_65",
+      "exam": "PTE Academic",
+      "start_score": "50",
+      "target_score": "65",
+      "feasible_window": "5 to 8 Weeks (1 hr/day)",
+      "daily_blueprint": "20m Academic Collocations & Reading Blanks + 15m Listening Dictation & Keywords + 15m Essay Structure + 10m Pronunciation Precision.",
+      "key_upgrade": "Higher reading/listening accuracy, strong collocation recognition, and consistent speaking rhythm."
+    },
+    {
+      "path_id": "pte_65_to_79",
+      "exam": "PTE Academic",
+      "start_score": "65",
+      "target_score": "79+",
+      "feasible_window": "8 to 12 Weeks (1 hr/day)",
+      "daily_blueprint": "20m Advanced Lexis & Discourse Markers + 15m High-Accuracy Grammar + 15m Write Essay & Summarize + 10m Native-like Stress & Flow.",
+      "key_upgrade": "High precision in Write From Dictation, academic vocabulary range, and clear stress/intonation."
+    }
+  ],
+  "parts_of_speech": [
+    {
+      "id": "pos_1",
+      "name": "Noun (नाम / संज्ञा)",
+      "simple_definition": "A naming word for a person, place, thing, or idea.",
+      "nepali_hindi_tip": "Just like 'किताब' (book), 'काठमाडौँ/दिल्ली' (place), or 'खुसी/खुशी' (happiness). Unlike Hindi, English nouns do NOT have masculine/feminine gender!",
+      "examples": [
+        "Teacher (शिक्षक)",
+        "Opportunity (अवसर / मौका)",
+        "Confidence (आत्मविश्वास)",
+        "Schedule (तालिका / समय-सारणी)"
+      ],
+      "trick": "If you can put 'a', 'an', 'the', or 'my' before it, it is a Noun (e.g., my decision)."
+    },
+    {
+      "id": "pos_2",
+      "name": "Pronoun (सर्वनाम)",
+      "simple_definition": "A word used instead of a noun so we don't repeat names.",
+      "nepali_hindi_tip": "I (म / मैं), You (तिमी-तपाईं / तुम-आप), He (ऊ-उहाँ / वह - male), She (उनी-उहाँ / वह - female), It (यो / यह - things/animals), We (हामी / हम), They (उनीहरू / वे).",
+      "examples": [
+        "He is my friend.",
+        "They are ready.",
+        "Give it to me."
+      ],
+      "trick": "Remember: English uses 'You' for everyone (younger or older), unlike Nepali (तँ/तिमी/तपाईं) or Hindi (तू/तुम/आप)."
+    },
+    {
+      "id": "pos_3",
+      "name": "Verb (क्रिया)",
+      "simple_definition": "An action word or a state of being. The engine of every sentence!",
+      "nepali_hindi_tip": "CRITICAL RULE: In Nepali/Hindi, the verb goes at the END ('म भात खान्छु' / 'मैं खाना खाता हूँ'). In English, the verb goes in the MIDDLE ('I eat rice').",
+      "examples": [
+        "Achieve (हासिल गर्नु / प्राप्त करना)",
+        "Explain (बुझाउनु / समझाना)",
+        "Am / Is / Are (हुनु / होना)"
+      ],
+      "trick": "Every English sentence MUST have at least one verb."
+    },
+    {
+      "id": "pos_4",
+      "name": "Adjective (विशेषण)",
+      "simple_definition": "A describing word that gives more information about a Noun.",
+      "nepali_hindi_tip": "Goes BEFORE the noun (e.g., 'Efficient worker' = दक्ष कामदार / कुशल कर्मचारी). Adjectives never become plural in English (say 'good books', NEVER 'goods books').",
+      "examples": [
+        "Accurate (सही / सटीक)",
+        "Reliable (भरपर्दो / भरोसेमंद)",
+        "Exhausted (धेरै थाकेको / बहुत थका हुआ)"
+      ],
+      "trick": "Ask 'What kind of [Noun]?' -> 'An obvious mistake' (स्पष्ट गल्ती)."
+    },
+    {
+      "id": "pos_5",
+      "name": "Adverb (क्रियाविशेषण)",
+      "simple_definition": "A word that describes a Verb, an Adjective, or another Adverb (tells HOW, WHEN, or HOW OFTEN).",
+      "nepali_hindi_tip": "Most English adverbs end in '-ly' (e.g., Slowly = बिस्तारै / धीरे से, Clearly = स्पष्ट रूपमा / स्पष्ट रूप से).",
+      "examples": [
+        "Gradually (बिस्तारै / धीरे-धीरे)",
+        "Frequently (प्रायः / अक्सर)",
+        "Completely (पूर्ण रूपमा / पूरी तरह से)"
+      ],
+      "trick": "Adjective + ly = Adverb (Quick -> Quickly, Careful -> Carefully)."
+    },
+    {
+      "id": "pos_6",
+      "name": "Preposition (नामयोगी / संबंधबोधक)",
+      "simple_definition": "Small words showing position, time, or direction (in, on, at, to, from, with).",
+      "nepali_hindi_tip": "In Nepali/Hindi, these attach AFTER the word ('टेबलमा' / 'मेज पर'). In English, they come BEFORE the noun ('on the table').",
+      "examples": [
+        "At 7 AM (time)",
+        "On Monday (days)",
+        "In Kathmandu / In Delhi (cities)",
+        "With my colleague (सँगे / के साथ)"
+      ],
+      "trick": "AT = exact clock time; ON = days/dates; IN = months/years/cities."
+    },
+    {
+      "id": "pos_7",
+      "name": "Conjunction (संयोजक)",
+      "simple_definition": "Glue words that connect two words or two sentences.",
+      "nepali_hindi_tip": "And (र / और), But (तर / लेकिन), Because (किनभने / क्योंकि), Although (यद्यपि / हालांकि), Therefore (त्यसैले / इसलिए).",
+      "examples": [
+        "I was tired, however I finished my work.",
+        "Although it rained, we went out."
+      ],
+      "trick": "Use 'However' and 'Therefore' instead of 'but' and 'so' to sound educated."
+    },
+    {
+      "id": "pos_8",
+      "name": "Article (उपपद - A, An, The)",
+      "simple_definition": "Pointers used before singular countable nouns.",
+      "nepali_hindi_tip": "Nepali and Hindi do not have 'The'! Use 'A' before consonant sounds (a book), 'An' before vowel sounds (an hour, an umbrella), and 'The' for specific things.",
+      "examples": [
+        "An honest man ('h' is silent, starts with 'o' sound)",
+        "A university (starts with 'yu' sound)",
+        "The sun, the report you sent me"
+      ],
+      "trick": "Listen to the SOUND, not the letter! 'An hour' (आवर), 'A uniform' (युनिफर्म)."
+    }
+  ],
+  "pronunciation_for_nepali_hindi": [
+    {
+      "id": "pron_1",
+      "title": "V vs. W (दाँत र ओठको नियम / दांत और होंठ का नियम)",
+      "problem": "Nepali and Hindi speakers often pronounce both V and W like 'भ' (bh) or 'व' (v). Native speakers hear them as completely different letters!",
+      "rule": "For V: Gently bite your bottom lip with your upper teeth and buzz (Very, Visit, Voice). For W: Make a tight round 'O' with your lips like blowing a whistle, NO teeth touching lips (Water, Work, Went).",
+      "devanagari_bridge": "V = upper teeth on lower lip + 'व' | W = round lips like 'उ' + 'व' (उ-आटर = Water).",
+      "practice_pairs": [
+        "Vest (भित्री गन्जी) vs. West (पश्चिम)",
+        "Vine (लहरा) vs. Wine (रक्सी)",
+        "Very (धेरै) vs. Wary (सतर्क)"
+      ]
+    },
+    {
+      "id": "pron_2",
+      "title": "The 'TH' Sound (जिब्रो टोक्ने नियम / जीभ का नियम)",
+      "problem": "Never replace English 'TH' with Nepali/Hindi 'थ' or 'द' (dental hard stops). English TH is made by blowing air.",
+      "rule": "Place the tip of your tongue gently between your upper and lower front teeth and blow air out.",
+      "devanagari_bridge": "Soft TH (air only): Think, Thank, Three. Buzzy TH (throat vibrates): This, That, The, Brother.",
+      "practice_pairs": [
+        "Three (तीन) vs. Tree (रूख)",
+        "Thank (धन्यवाद) vs. Tank (ट्याङ्की)",
+        "There (त्यहाँ) vs. Dare (हिम्मत)"
+      ]
+    },
+    {
+      "id": "pron_3",
+      "title": "S vs. SH (स र श को फरक / स और श का अंतर)",
+      "problem": "Mixing 'स' (S) and 'श' (SH) changes word meanings completely.",
+      "rule": "For S: Smile slightly, teeth together, hiss like a snake (See, Sell, Same). For SH: Push lips forward into a square/round shape and say 'Shhh' like quieting a baby (She, Shell, Shame).",
+      "devanagari_bridge": "S = पातलो 'स' | SH = मोटो 'श'",
+      "practice_pairs": [
+        "See (हेर्नु) vs. She (उनी)",
+        "Seat (सिट) vs. Sheet (पाना/तन्ना)",
+        "Save (बचाउनु) vs. Shave (दाह्री काट्नु)"
+      ]
+    },
+    {
+      "id": "pron_4",
+      "title": "Z vs. J (ज र ज़ को फरक)",
+      "problem": "In Devanagari, 'ज' is pronounced with the tongue hitting the roof of the mouth (like 'Juice'). English 'Z' is a buzzing sound.",
+      "rule": "Keep teeth together, smile, and make a buzzing bee sound 'Zzzzz' without touching the tongue to the roof of your mouth.",
+      "devanagari_bridge": "J = ज (Juice, Job) | Z = ज़ (Zoo, Zero, Busy = बिज़ी, Easy = इज़ी).",
+      "practice_pairs": [
+        "Zoo (चिडियाखाना) vs. Jew",
+        "Prize (पुरस्कार) vs. Price (मूल्य)",
+        "Eyes (आँखाहरू) vs. Ice (बरफ)"
+      ]
+    },
+    {
+      "id": "pron_5",
+      "title": "Stop Adding 'I' Before 'S' Clusters (स्कूल होइन, स्कूल!)",
+      "problem": "Hindi/Nepali speakers often add a vowel before words starting with S + consonant (saying 'is-school', 'is-station', 'es-smart').",
+      "rule": "Start directly with the hissing 'Sssss' sound. Do NOT say 'i' or 'e' before S.",
+      "devanagari_bridge": "Say 'स्-कूल' (Sss-kool), NOT 'इस्कूल'. Say 'स्-मार्ट' (Sss-mart), NOT 'इस्मार्ट'.",
+      "practice_pairs": [
+        "School",
+        "Station",
+        "Smart",
+        "Special",
+        "Student",
+        "Strategy"
+      ]
+    },
+    {
+      "id": "pron_6",
+      "title": "The Lazy Vowel / Schwa (अ) & Word Stress",
+      "problem": "Nepali and Hindi give equal weight to every syllable. English shouts ONE syllable and whispers the rest as a lazy 'अ' (uh).",
+      "rule": "Make one syllable loud and clear; relax your mouth for the others.",
+      "devanagari_bridge": "Banana = ब-ना-न (buh-NAA-nuh) | About = अ-बाउट (uh-BOUT) | Comfortable = कम्फ-ट-बल (KUMF-tuh-buhl, NOT com-for-tay-bul!).",
+      "practice_pairs": [
+        "Vegetable = भेज-ट-बल (VEJ-tuh-buhl)",
+        "Restaurant = रेस-ट्रन्ट (RES-tront)",
+        "Chocolate = चक-लट (CHOK-luht)"
+      ]
+    },
+    {
+      "id": "pron_7",
+      "title": "The Magic Silent 'E' & F vs. PH",
+      "problem": "Pronouncing the final 'e' or pronouncing 'F' with both lips ('फ') instead of teeth + lip.",
+      "rule": "1) Final 'E' is silent and makes the earlier vowel say its alphabet name (Cap -> Cape). 2) For 'F', touch upper teeth to lower lip and blow air (Fine, Office, Phone).",
+      "devanagari_bridge": "Hope = होप (NOT होपे) | Make = मेक (NOT मेके) | F = दाँत र ओठबाट हावा फाल्ने 'फ़'.",
+      "practice_pairs": [
+        "Kit -> Kite",
+        "Hop -> Hope",
+        "Mad -> Made",
+        "Fan / Photo / Coffee"
+      ]
+    }
+  ],
+  "grammar_lessons": [
+    {
+      "lesson_id": "g_1",
+      "day": 1,
+      "title": "Sentence Structure: SVO vs SOV",
+      "formula": "Subject + Verb + Object",
+      "explanation": "Nepali and Hindi use Subject-Object-Verb (म पानी पिउँछु / मैं पानी पीता हूँ). English flips the last two: Subject-Verb-Object (I drink water).",
+      "examples": [
+        {
+          "en": "I learn English.",
+          "ne_hi": "म अंग्रेजी सिक्छु / मैं अंग्रेजी सीखता हूँ"
+        },
+        {
+          "en": "She manages the budget.",
+          "ne_hi": "उनी बजेट व्यवस्थापन गर्छिन् / वह बजट संभालती है"
+        }
+      ]
+    },
+    {
+      "lesson_id": "g_2",
+      "day": 2,
+      "title": "The 'To Be' Verb (Am, Is, Are) - Present State",
+      "formula": "I am | He/She/It is | You/We/They are",
+      "explanation": "Used to describe identity, feelings, professions, or locations right now. No action verb is needed.",
+      "examples": [
+        {
+          "en": "I am confident.",
+          "ne_hi": "म आत्मविश्वासी छु / मैं आत्मविश्वासी हूँ"
+        },
+        {
+          "en": "The deadline is tomorrow.",
+          "ne_hi": "अन्तिम मिति भोलि हो / अंतिम तिथि कल है"
+        }
+      ]
+    },
+    {
+      "lesson_id": "g_3",
+      "day": 3,
+      "title": "Simple Present Tense (Habits & Universal Facts)",
+      "formula": "Subject + V1 (add -s/-es for He, She, It)",
+      "explanation": "Used for daily routines, habits, and permanent truths. NEVER use this for what is happening right this second!",
+      "examples": [
+        {
+          "en": "He works in an office.",
+          "ne_hi": "ऊ अफिसमा काम गर्छ / वह ऑफिस में काम करता है"
+        },
+        {
+          "en": "They appreciate honest feedback.",
+          "ne_hi": "उनीहरू इमानदार प्रतिक्रियाको कदर गर्छन्"
+        }
+      ]
+    },
+    {
+      "lesson_id": "g_4",
+      "day": 4,
+      "title": "Simple Present: Negatives & Questions (Do / Does)",
+      "formula": "Do/Does + Subject + V1 (Base Verb)",
+      "explanation": "When 'Does' appears, remove the '-s' from the main verb! Say 'Does she work?', NEVER 'Does she works?'.",
+      "examples": [
+        {
+          "en": "I do not (don't) agree.",
+          "ne_hi": "म सहमत छैन / मैं सहमत नहीं हूँ"
+        },
+        {
+          "en": "Does he know the schedule?",
+          "ne_hi": "के उसलाई तालिका थाहा छ? / क्या उसे शेड्यूल पता है?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "g_5",
+      "day": 5,
+      "title": "Present Continuous Tense (Happening Right Now)",
+      "formula": "Subject + am/is/are + Verb-ing",
+      "explanation": "Equivalent to Nepali '...दै छु/छ' or Hindi '...रहा हूँ/रही है'. Used for actions happening at the exact moment of speaking.",
+      "examples": [
+        {
+          "en": "I am preparing for my interview.",
+          "ne_hi": "म मेरो अन्तर्वार्ताको तयारी गर्दैछु"
+        },
+        {
+          "en": "She is explaining the method.",
+          "ne_hi": "उनी तरिका बुझाउँदैछिन्"
+        }
+      ]
+    },
+    {
+      "lesson_id": "g_6",
+      "day": 8,
+      "title": "Simple Past Tense (Finished Actions)",
+      "formula": "Subject + V2 (Regular -ed or Irregular)",
+      "explanation": "Equivalent to Nepali '...एँ/यो' or Hindi '...आ/ई/ए'. Used when the action finished completely in the past (yesterday, last week, 2 hours ago).",
+      "examples": [
+        {
+          "en": "We discussed the issue yesterday.",
+          "ne_hi": "हामीले हिजो यस विषयमा छलफल गर्यौं"
+        },
+        {
+          "en": "I went to the market and bought vegetables.",
+          "ne_hi": "म बजार गएँ र तरकारी किनें"
+        }
+      ]
+    },
+    {
+      "lesson_id": "g_7",
+      "day": 10,
+      "title": "Simple Past Negatives & Questions (Did + V1)",
+      "formula": "Did + Subject + V1 (Base Verb)",
+      "explanation": "GOLDEN RULE: After 'Did' or 'Didn't', ALWAYS use the first form (V1) of the verb! Say 'Did you go?', NEVER 'Did you went?'.",
+      "examples": [
+        {
+          "en": "Did you receive my message?",
+          "ne_hi": "के तपाईंले मेरो सन्देश पाउनुभयो?"
+        },
+        {
+          "en": "She didn't attend the meeting.",
+          "ne_hi": "उनी बैठकमा उपस्थित भइनन्"
+        }
+      ]
+    },
+    {
+      "lesson_id": "g_8",
+      "day": 11,
+      "title": "Past Continuous Tense (Past Background Action)",
+      "formula": "Subject + was/were + Verb-ing",
+      "explanation": "Equivalent to Nepali '...दै थिएँ/थियो' or Hindi '...रहा था/रही थी'. Used to show what was happening when another action interrupted.",
+      "examples": [
+        {
+          "en": "I was sleeping when you called.",
+          "ne_hi": "तिमीले फोन गर्दा म सुतिरहेको थिएँ"
+        },
+        {
+          "en": "They were waiting for the bus.",
+          "ne_hi": "उनीहरू बस पर्खिरहेका थिए"
+        }
+      ]
+    },
+    {
+      "lesson_id": "g_9",
+      "day": 15,
+      "title": "Future Tense: 'Going to' vs 'Will'",
+      "formula": "Subject + am/is/are + going to + V1  |  Subject + will + V1",
+      "explanation": "Use 'Going to' for plans already decided before speaking. Use 'Will' for instant decisions made right now or promises.",
+      "examples": [
+        {
+          "en": "I am going to start a business next year. (Plan)",
+          "ne_hi": "म अर्को वर्ष व्यवसाय सुरु गर्न गइरहेको छु"
+        },
+        {
+          "en": "Your bag looks heavy. I will help you! (Instant decision)",
+          "ne_hi": "म तिमीलाई मद्दत गर्नेछु"
+        }
+      ]
+    },
+    {
+      "lesson_id": "g_10",
+      "day": 17,
+      "title": "Present Perfect Tense (The Past-to-Present Bridge)",
+      "formula": "Subject + have/has + V3 (Past Participle)",
+      "explanation": "Equivalent to Nepali '...एको छु/छ' or Hindi '...चुका हूँ / ...आ है'. Connects a past action to NOW. NEVER use 'yesterday' or 'last year' with Present Perfect!",
+      "examples": [
+        {
+          "en": "I have completed my task.",
+          "ne_hi": "मैले मेरो काम पूरा गरिसकेको छु / मैंने अपना काम पूरा कर लिया है"
+        },
+        {
+          "en": "Have you ever visited Pokhara?",
+          "ne_hi": "के तपाईं कहिल्यै पोखरा जानुभएको छ?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "g_11",
+      "day": 22,
+      "title": "Modal Verbs (Can, Could, Should, Must, Might)",
+      "formula": "Subject + Modal + V1 (Base Verb - NO 'to', NO '-s')",
+      "explanation": "Used for ability, polite requests, advice, and rules. Never put 'to' after can/could/should/must.",
+      "examples": [
+        {
+          "en": "Could you clarify this point? (Polite request)",
+          "ne_hi": "के तपाईं यो कुरा स्पष्ट पार्न सक्नुहुन्छ?"
+        },
+        {
+          "en": "You should practice daily. (Advice)",
+          "ne_hi": "तपाईंले दैनिक अभ्यास गर्नुपर्छ"
+        }
+      ]
+    },
+    {
+      "lesson_id": "g_12",
+      "day": 26,
+      "title": "First Conditional (Real Future Possibilities)",
+      "formula": "If + Simple Present, Subject + will + V1",
+      "explanation": "Used when one future action depends on another. Do NOT put 'will' in the 'If' part.",
+      "examples": [
+        {
+          "en": "If I practice for one hour daily, I will speak fluent English.",
+          "ne_hi": "यदि मैले दैनिक एक घण्टा अभ्यास गरें भने, म धाराप्रवाह अंग्रेजी बोल्नेछु"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": 1,
+      "day": 1,
+      "word": "Achieve",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "अ-चीभ (uh-CHEEV)",
+      "meaning_ne_hi": "हासिल गर्नु / प्राप्त करना",
+      "example_sentence": "She worked hard to achieve her goals.",
+      "meaning_en": "To successfully reach a goal or result through effort.",
+      "meaning_ne_on_tap": "हासिल गर्नु"
+    },
+    {
+      "id": 2,
+      "day": 1,
+      "word": "Adjust",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "अ-जस्ट (uh-JUST)",
+      "meaning_ne_hi": "मिलाउनु / समायोजित करना",
+      "example_sentence": "It takes time to adjust to a new job.",
+      "meaning_en": "To change something slightly so it fits or works better.",
+      "meaning_ne_on_tap": "मिलाउनु"
+    },
+    {
+      "id": 3,
+      "day": 1,
+      "word": "Admit",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "अड-मिट (uhd-MIT)",
+      "meaning_ne_hi": "स्वीकार गर्नु / मान लेना",
+      "example_sentence": "He admitted that he made a mistake.",
+      "meaning_en": "To agree or confess that something is true or that you did something.",
+      "meaning_ne_on_tap": "स्वीकार गर्नु"
+    },
+    {
+      "id": 4,
+      "day": 1,
+      "word": "Advise",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "अड-भाइज् (uhd-VYZ)",
+      "meaning_ne_hi": "सल्लाह दिनु / सलाह देना",
+      "example_sentence": "Doctors advise us to drink more water.",
+      "meaning_en": "To offer a suggestion or recommendation about what someone should do.",
+      "meaning_ne_on_tap": "सल्लाह दिनु"
+    },
+    {
+      "id": 5,
+      "day": 1,
+      "word": "Afford",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "अ-फोर्ड (uh-FORD)",
+      "meaning_ne_hi": "खर्च धान्न सक्नु / सामर्थ्य रखना",
+      "example_sentence": "I cannot afford a new car right now.",
+      "meaning_en": "To have enough money or time to pay for or do something.",
+      "meaning_ne_on_tap": "खर्च धान्न सक्नु"
+    },
+    {
+      "id": 6,
+      "day": 1,
+      "word": "Announce",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "अ-नाउन्स (uh-NOUNS)",
+      "meaning_ne_hi": "घोषणा गर्नु / घोषणा करना",
+      "example_sentence": "They will announce the winner tomorrow.",
+      "meaning_en": "To make a public or official statement about something.",
+      "meaning_ne_on_tap": "घोषणा गर्नु"
+    },
+    {
+      "id": 7,
+      "day": 1,
+      "word": "Apologize",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "अ-पल-अ-जाइज् (uh-POL-uh-jyz)",
+      "meaning_ne_hi": "माफी माग्नु / माफ़ी मांगना",
+      "example_sentence": "I apologize for arriving late.",
+      "meaning_en": "To say sorry for doing something wrong or causing trouble.",
+      "meaning_ne_on_tap": "माफी माग्नु"
+    },
+    {
+      "id": 8,
+      "day": 1,
+      "word": "Appear",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "अ-पियर (uh-PEER)",
+      "meaning_ne_hi": "देखा पर्नु / प्रतीत होना",
+      "example_sentence": "You appear very tired today.",
+      "meaning_en": "To come into sight, or to seem a certain way.",
+      "meaning_ne_on_tap": "देखा पर्नु"
+    },
+    {
+      "id": 9,
+      "day": 1,
+      "word": "Appreciate",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "अ-प्री-शी-एट (uh-PREE-shee-ayt)",
+      "meaning_ne_hi": "कदर गर्नु / सराहना करना",
+      "example_sentence": "I really appreciate your help.",
+      "meaning_en": "To recognize the value of something or feel thankful for it.",
+      "meaning_ne_on_tap": "कदर गर्नु"
+    },
+    {
+      "id": 10,
+      "day": 1,
+      "word": "Approach",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "अ-प्रोच (uh-PROHCH)",
+      "meaning_ne_hi": "नजिक आउनु / संपर्क करना",
+      "example_sentence": "Winter is approaching quickly.",
+      "meaning_en": "To come closer in distance or time, or to handle a problem in a specific way.",
+      "meaning_ne_on_tap": "नजिक आउनु"
+    },
+    {
+      "id": 11,
+      "day": 2,
+      "word": "Arrange",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "अ-रेन्ज (uh-RAYNJ)",
+      "meaning_ne_hi": "व्यवस्था मिलाउनु / व्यवस्था करना",
+      "example_sentence": "I will arrange a meeting for Monday.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'arrange'.",
+      "meaning_ne_on_tap": "व्यवस्था मिलाउनु"
+    },
+    {
+      "id": 12,
+      "day": 2,
+      "word": "Assume",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "अ-स्यूम (uh-SOOM)",
+      "meaning_ne_hi": "अनुमान गर्नु / मान लेना",
+      "example_sentence": "Don't assume anything without facts.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'assume'.",
+      "meaning_ne_on_tap": "अनुमान गर्नु"
+    },
+    {
+      "id": 13,
+      "day": 2,
+      "word": "Attempt",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "अ-टेम्प्ट (uh-TEMPT)",
+      "meaning_ne_hi": "प्रयास गर्नु / प्रयास करना",
+      "example_sentence": "He attempted to climb the mountain.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'attempt'.",
+      "meaning_ne_on_tap": "प्रयास गर्नु"
+    },
+    {
+      "id": 14,
+      "day": 2,
+      "word": "Avoid",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "अ-भोइड (uh-VOYD)",
+      "meaning_ne_hi": "टाढा रहनु / बचना",
+      "example_sentence": "You should avoid eating too much sugar.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'avoid'.",
+      "meaning_ne_on_tap": "टाढा रहनु"
+    },
+    {
+      "id": 15,
+      "day": 2,
+      "word": "Behave",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "बि-हेभ (bi-HAYV)",
+      "meaning_ne_hi": "व्यवहार गर्नु / व्यवहार करना",
+      "example_sentence": "The children behaved very well.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'behave'.",
+      "meaning_ne_on_tap": "व्यवहार गर्नु"
+    },
+    {
+      "id": 16,
+      "day": 2,
+      "word": "Belong",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "बि-लङ (bi-LONG)",
+      "meaning_ne_hi": "स्वामित्वमा हुनु / संबंधित होना",
+      "example_sentence": "This laptop belongs to my manager.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'belong'.",
+      "meaning_ne_on_tap": "स्वामित्वमा हुनु"
+    },
+    {
+      "id": 17,
+      "day": 2,
+      "word": "Blame",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "ब्लेम (BLAYM)",
+      "meaning_ne_hi": "दोष दिनु / दोष देना",
+      "example_sentence": "Don't blame others for your mistakes.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'blame'.",
+      "meaning_ne_on_tap": "दोष दिनु"
+    },
+    {
+      "id": 18,
+      "day": 2,
+      "word": "Bother",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "ब-दर (BOTH-er)",
+      "meaning_ne_hi": "दुःख दिनु / परेशान करना",
+      "example_sentence": "Sorry to bother you, can I ask a question?",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'bother'.",
+      "meaning_ne_on_tap": "दुःख दिनु"
+    },
+    {
+      "id": 19,
+      "day": 2,
+      "word": "Cancel",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "क्यान्-सल (KAN-suhl)",
+      "meaning_ne_hi": "रद्द गर्नु / रद्द करना",
+      "example_sentence": "We had to cancel our trip due to rain.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'cancel'.",
+      "meaning_ne_on_tap": "रद्द गर्नु"
+    },
+    {
+      "id": 20,
+      "day": 2,
+      "word": "Celebrate",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "से-ल-ब्रेट (SEL-uh-brayt)",
+      "meaning_ne_hi": "उत्सव मनाउनु / जश्न मनाना",
+      "example_sentence": "Let's celebrate your promotion tonight!",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'celebrate'.",
+      "meaning_ne_on_tap": "उत्सव मनाउनु"
+    },
+    {
+      "id": 21,
+      "day": 3,
+      "word": "Challenge",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "च्या-लेन्ज (CHAL-inj)",
+      "meaning_ne_hi": "चुनौती दिनु / चुनौती देना",
+      "example_sentence": "This project will challenge our skills.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'challenge'.",
+      "meaning_ne_on_tap": "चुनौती दिनु"
+    },
+    {
+      "id": 22,
+      "day": 3,
+      "word": "Claim",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "क्लेम (KLAYM)",
+      "meaning_ne_hi": "दाबी गर्नु / दावा करना",
+      "example_sentence": "He claims that he knows the secret.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'claim'.",
+      "meaning_ne_on_tap": "दाबी गर्नु"
+    },
+    {
+      "id": 23,
+      "day": 3,
+      "word": "Clarify",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "क्ल्या-रि-फाइ (KLAR-uh-fy)",
+      "meaning_ne_hi": "स्पष्ट पार्नु / स्पष्ट करना",
+      "example_sentence": "Could you clarify what you mean?",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'clarify'.",
+      "meaning_ne_on_tap": "स्पष्ट पार्नु"
+    },
+    {
+      "id": 24,
+      "day": 3,
+      "word": "Combine",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "कम-बाइन (kuhm-BYN)",
+      "meaning_ne_hi": "मिसाउनु / मिलाना",
+      "example_sentence": "Combine flour and water to make dough.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'combine'.",
+      "meaning_ne_on_tap": "मिसाउनु"
+    },
+    {
+      "id": 25,
+      "day": 3,
+      "word": "Compare",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "कम-पेयर (kuhm-PAIR)",
+      "meaning_ne_hi": "तुलना गर्नु / तुलना करना",
+      "example_sentence": "Always compare prices before buying.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'compare'.",
+      "meaning_ne_on_tap": "तुलना गर्नु"
+    },
+    {
+      "id": 26,
+      "day": 3,
+      "word": "Complain",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "कम-प्लेन (kuhm-PLAYN)",
+      "meaning_ne_hi": "गुनासो गर्नु / शिकायत करना",
+      "example_sentence": "Customers complained about the slow service.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'complain'.",
+      "meaning_ne_on_tap": "गुनासो गर्नु"
+    },
+    {
+      "id": 27,
+      "day": 3,
+      "word": "Concentrate",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "कन्-सन्-ट्रेट (KON-suhn-trayt)",
+      "meaning_ne_hi": "ध्यान केन्द्रित गर्नु / ध्यान लगाना",
+      "example_sentence": "Please turn off the TV; I cannot concentrate.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'concentrate'.",
+      "meaning_ne_on_tap": "ध्यान केन्द्रित गर्नु"
+    },
+    {
+      "id": 28,
+      "day": 3,
+      "word": "Confirm",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "कन्-फर्म (kuhn-FURM)",
+      "meaning_ne_hi": "पुष्टि गर्नु / पुष्टि करना",
+      "example_sentence": "Please confirm your attendance by email.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'confirm'.",
+      "meaning_ne_on_tap": "पुष्टि गर्नु"
+    },
+    {
+      "id": 29,
+      "day": 3,
+      "word": "Confuse",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "कन्-फ्यूज् (kuhn-FYOOZ)",
+      "meaning_ne_hi": "अलमल्याउनु / भ्रमित करना",
+      "example_sentence": "These two rules always confuse me.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'confuse'.",
+      "meaning_ne_on_tap": "अलमल्याउनु"
+    },
+    {
+      "id": 30,
+      "day": 3,
+      "word": "Connect",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "क-नेक्ट (kuh-NEKT)",
+      "meaning_ne_hi": "जोड्नु / जोड़ना",
+      "example_sentence": "This road connects Kathmandu to Pokhara.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'connect'.",
+      "meaning_ne_on_tap": "जोड्नु"
+    },
+    {
+      "id": 31,
+      "day": 4,
+      "word": "Consider",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "कन्-सि-डर (kuhn-SID-er)",
+      "meaning_ne_hi": "विचार गर्नु / विचार करना",
+      "example_sentence": "We are considering your job application.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'consider'.",
+      "meaning_ne_on_tap": "विचार गर्नु"
+    },
+    {
+      "id": 32,
+      "day": 4,
+      "word": "Contain",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "कन्-टेन (kuhn-TAYN)",
+      "meaning_ne_hi": "समावेश हुनु / शामिल होना",
+      "example_sentence": "This drink contains a lot of sugar.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'contain'.",
+      "meaning_ne_on_tap": "समावेश हुनु"
+    },
+    {
+      "id": 33,
+      "day": 4,
+      "word": "Continue",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "कन्-टि-न्यू (kuhn-TIN-yoo)",
+      "meaning_ne_hi": "जारी राख्नु / जारी रखना",
+      "example_sentence": "We will continue the lesson tomorrow.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'continue'.",
+      "meaning_ne_on_tap": "जारी राख्नु"
+    },
+    {
+      "id": 34,
+      "day": 4,
+      "word": "Convince",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "कन्-भिन्स (kuhn-VINS)",
+      "meaning_ne_hi": "मनाउनु / राज़ी करना",
+      "example_sentence": "She convinced me to join the English class.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'convince'.",
+      "meaning_ne_on_tap": "मनाउनु"
+    },
+    {
+      "id": 35,
+      "day": 4,
+      "word": "Create",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "क्रि-एट (kree-AYT)",
+      "meaning_ne_hi": "सिर्जना गर्नु / बनाना",
+      "example_sentence": "We need to create a daily study plan.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'create'.",
+      "meaning_ne_on_tap": "सिर्जना गर्नु"
+    },
+    {
+      "id": 36,
+      "day": 4,
+      "word": "Deliver",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "डि-लि-भर (di-LIV-er)",
+      "meaning_ne_hi": "पुर्याउनु / पहुंचाना",
+      "example_sentence": "They deliver packages within 24 hours.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'deliver'.",
+      "meaning_ne_on_tap": "पुर्याउनु"
+    },
+    {
+      "id": 37,
+      "day": 4,
+      "word": "Demand",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "डि-मान्ड (di-MAND)",
+      "meaning_ne_hi": "माग गर्नु / मांग करना",
+      "example_sentence": "Workers demanded better safety rules.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'demand'.",
+      "meaning_ne_on_tap": "माग गर्नु"
+    },
+    {
+      "id": 38,
+      "day": 4,
+      "word": "Depend",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "डि-पेन्ड (di-PEND)",
+      "meaning_ne_hi": "भर पर्नु / निर्भर होना",
+      "example_sentence": "Success depends on your daily effort.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'depend'.",
+      "meaning_ne_on_tap": "भर पर्नु"
+    },
+    {
+      "id": 39,
+      "day": 4,
+      "word": "Describe",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "डि-स्क्राइब (di-SKRYB)",
+      "meaning_ne_hi": "वर्णन गर्नु / वर्णन करना",
+      "example_sentence": "Can you describe the person you saw?",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'describe'.",
+      "meaning_ne_on_tap": "वर्णन गर्नु"
+    },
+    {
+      "id": 40,
+      "day": 4,
+      "word": "Deserve",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "डि-जर्भ (di-ZURV)",
+      "meaning_ne_hi": "योग्य हुनु / लायक होना",
+      "example_sentence": "You worked hard and deserve a break.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'deserve'.",
+      "meaning_ne_on_tap": "योग्य हुनु"
+    },
+    {
+      "id": 41,
+      "day": 5,
+      "word": "Destroy",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "डि-स्ट्रोय (di-STROY)",
+      "meaning_ne_hi": "नष्ट गर्नु / नष्ट करना",
+      "example_sentence": "The flood destroyed many bridges.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'destroy'.",
+      "meaning_ne_on_tap": "नष्ट गर्नु"
+    },
+    {
+      "id": 42,
+      "day": 5,
+      "word": "Develop",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "डि-भे-लप (di-VEL-uhp)",
+      "meaning_ne_hi": "विकास गर्नु / विकसित करना",
+      "example_sentence": "Reading daily helps develop your vocabulary.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'develop'.",
+      "meaning_ne_on_tap": "विकास गर्नु"
+    },
+    {
+      "id": 43,
+      "day": 5,
+      "word": "Disagree",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "डिस-अ-ग्री (dis-uh-GREE)",
+      "meaning_ne_hi": "असहमत हुनु / असहमत होना",
+      "example_sentence": "I politely disagree with your opinion.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'disagree'.",
+      "meaning_ne_on_tap": "असहमत हुनु"
+    },
+    {
+      "id": 44,
+      "day": 5,
+      "word": "Discover",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "डि-स्क-भर (di-SKUV-er)",
+      "meaning_ne_hi": "पत्ता लगाउनु / खोज करना",
+      "example_sentence": "Scientists discovered a new medicine.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'discover'.",
+      "meaning_ne_on_tap": "पत्ता लगाउनु"
+    },
+    {
+      "id": 45,
+      "day": 5,
+      "word": "Discuss",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "डि-स्कस (di-SKUS)",
+      "meaning_ne_hi": "छलफल गर्नु / चर्चा करना",
+      "example_sentence": "Let's discuss this topic in our meeting.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'discuss'.",
+      "meaning_ne_on_tap": "छलफल गर्नु"
+    },
+    {
+      "id": 46,
+      "day": 5,
+      "word": "Doubt",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "डाउट (DOWT - 'b' is silent!)",
+      "meaning_ne_hi": "शंका गर्नु / संदेह करना",
+      "example_sentence": "I doubt that it will rain today.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'doubt'.",
+      "meaning_ne_on_tap": "शंका गर्नु"
+    },
+    {
+      "id": 47,
+      "day": 5,
+      "word": "Encourage",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "इन्-क-रिज (in-KUR-ij)",
+      "meaning_ne_hi": "प्रोत्साहन दिनु / प्रोत्साहित करना",
+      "example_sentence": "Good teachers encourage students to speak.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'encourage'.",
+      "meaning_ne_on_tap": "प्रोत्साहन दिनु"
+    },
+    {
+      "id": 48,
+      "day": 5,
+      "word": "Establish",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "इ-स्ट्याब-लिश (i-STAB-lish)",
+      "meaning_ne_hi": "स्थापना गर्नु / स्थापित करना",
+      "example_sentence": "The company was established in 2015.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'establish'.",
+      "meaning_ne_on_tap": "स्थापना गर्नु"
+    },
+    {
+      "id": 49,
+      "day": 5,
+      "word": "Estimate",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "एस-टि-मेट (ES-tuh-mayt)",
+      "meaning_ne_hi": "अनुमान लगाउनु / अनुमान लगाना",
+      "example_sentence": "We estimate the repair will cost 5000 rupees.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'estimate'.",
+      "meaning_ne_on_tap": "अनुमान लगाउनु"
+    },
+    {
+      "id": 50,
+      "day": 5,
+      "word": "Examine",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "इग्-ज्या-मिन (ig-ZAM-in)",
+      "meaning_ne_hi": "जाँच गर्नु / जांच करना",
+      "example_sentence": "The doctor examined the patient carefully.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'examine'.",
+      "meaning_ne_on_tap": "जाँच गर्नु"
+    },
+    {
+      "id": 51,
+      "day": 6,
+      "word": "Accurate",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "एक्यु-रट (AK-yuh-ruht)",
+      "meaning_ne_hi": "सही / सटीक",
+      "example_sentence": "Your calculation is completely accurate.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'accurate'.",
+      "meaning_ne_on_tap": "सही"
+    },
+    {
+      "id": 52,
+      "day": 6,
+      "word": "Anxious",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "एङ्-शस (ANGK-shuhs)",
+      "meaning_ne_hi": "चिन्तित / चिंतित",
+      "example_sentence": "He felt anxious before his job interview.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'anxious'.",
+      "meaning_ne_on_tap": "चिन्तित"
+    },
+    {
+      "id": 53,
+      "day": 6,
+      "word": "Appropriate",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "अ-प्रो-प्रि-अट (uh-PROH-pree-uht)",
+      "meaning_ne_hi": "उपयुक्त / उचित",
+      "example_sentence": "Wear appropriate clothes for the office.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'appropriate'.",
+      "meaning_ne_on_tap": "उपयुक्त"
+    },
+    {
+      "id": 54,
+      "day": 6,
+      "word": "Available",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "अ-भे-ल-बल (uh-VAY-luh-buhl)",
+      "meaning_ne_hi": "उपलब्ध / उपलब्ध",
+      "example_sentence": "Are you available for a call at 4 PM?",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'available'.",
+      "meaning_ne_on_tap": "उपलब्ध"
+    },
+    {
+      "id": 55,
+      "day": 6,
+      "word": "Average",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "एभ-रिज (AV-rij)",
+      "meaning_ne_hi": "औसत / औसत",
+      "example_sentence": "My English level is improving from basic to average.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'average'.",
+      "meaning_ne_on_tap": "औसत"
+    },
+    {
+      "id": 56,
+      "day": 6,
+      "word": "Aware",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "अ-वेयर (uh-WAIR)",
+      "meaning_ne_hi": "जानकार / जागरूक",
+      "example_sentence": "Are you aware of the new office rules?",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'aware'.",
+      "meaning_ne_on_tap": "जानकार"
+    },
+    {
+      "id": 57,
+      "day": 6,
+      "word": "Awkward",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "अक्-वर्ड (AWK-werd)",
+      "meaning_ne_hi": "असहज / अजीब",
+      "example_sentence": "There was an awkward silence in the room.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'awkward'.",
+      "meaning_ne_on_tap": "असहज"
+    },
+    {
+      "id": 58,
+      "day": 6,
+      "word": "Brief",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "ब्रीफ (BREEF)",
+      "meaning_ne_hi": "छोटो / संक्षिप्त",
+      "example_sentence": "Let's have a brief discussion before lunch.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'brief'.",
+      "meaning_ne_on_tap": "छोटो"
+    },
+    {
+      "id": 59,
+      "day": 6,
+      "word": "Brilliant",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "ब्रिल्-यन्ट (BRIL-yuhnt)",
+      "meaning_ne_hi": "अति बुद्धिमान / शानदार",
+      "example_sentence": "That is a brilliant idea!",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'brilliant'.",
+      "meaning_ne_on_tap": "अति बुद्धिमान"
+    },
+    {
+      "id": 60,
+      "day": 6,
+      "word": "Calm",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "काम् (KAHM - 'l' is silent!)",
+      "meaning_ne_hi": "शान्त / शांत",
+      "example_sentence": "Stay calm during an emergency.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'calm'.",
+      "meaning_ne_on_tap": "शान्त"
+    },
+    {
+      "id": 61,
+      "day": 7,
+      "word": "Capable",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "के-प-बल (KAY-puh-buhl)",
+      "meaning_ne_hi": "सक्षम / सक्षम",
+      "example_sentence": "She is capable of leading the whole team.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'capable'.",
+      "meaning_ne_on_tap": "सक्षम"
+    },
+    {
+      "id": 62,
+      "day": 7,
+      "word": "Certain",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "सर-टन (SUR-tn)",
+      "meaning_ne_hi": "निश्चित / निश्चित",
+      "example_sentence": "I am 100% certain about the answer.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'certain'.",
+      "meaning_ne_on_tap": "निश्चित"
+    },
+    {
+      "id": 63,
+      "day": 7,
+      "word": "Common",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "क-मन (KOM-uhn)",
+      "meaning_ne_hi": "सामान्य / आम",
+      "example_sentence": "Making tense mistakes is very common for beginners.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'common'.",
+      "meaning_ne_on_tap": "सामान्य"
+    },
+    {
+      "id": 64,
+      "day": 7,
+      "word": "Complicated",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "कम्-प्लि-के-टिड (KOM-pli-kay-tid)",
+      "meaning_ne_hi": "जटिल / जटिल",
+      "example_sentence": "English grammar is not as complicated as it looks.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'complicated'.",
+      "meaning_ne_on_tap": "जटिल"
+    },
+    {
+      "id": 65,
+      "day": 7,
+      "word": "Confident",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "कन्-फि-डन्ट (KON-fi-duhnt)",
+      "meaning_ne_hi": "आत्मविश्वासी / आत्मविश्वासी",
+      "example_sentence": "Speak slowly and sound confident.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'confident'.",
+      "meaning_ne_on_tap": "आत्मविश्वासी"
+    },
+    {
+      "id": 66,
+      "day": 7,
+      "word": "Consistent",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "कन्-सिस-टन्ट (kuhn-SIS-tuhnt)",
+      "meaning_ne_hi": "निरन्तर / लगातार",
+      "example_sentence": "Consistent daily practice brings fluency.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'consistent'.",
+      "meaning_ne_on_tap": "निरन्तर"
+    },
+    {
+      "id": 67,
+      "day": 7,
+      "word": "Convenient",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "कन्-भी-न्यन्ट (kuhn-VEEN-yuhnt)",
+      "meaning_ne_hi": "सुविधाजनक / सुविधाजनक",
+      "example_sentence": "Online classes are very convenient for workers.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'convenient'.",
+      "meaning_ne_on_tap": "सुविधाजनक"
+    },
+    {
+      "id": 68,
+      "day": 7,
+      "word": "Curious",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "क्यु-रि-अस (KYOOR-ee-uhs)",
+      "meaning_ne_hi": "जिज्ञासु / जिज्ञासु",
+      "example_sentence": "Children are naturally curious about everything.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'curious'.",
+      "meaning_ne_on_tap": "जिज्ञासु"
+    },
+    {
+      "id": 69,
+      "day": 7,
+      "word": "Decent",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "डी-सन्ट (DEE-suhnt)",
+      "meaning_ne_hi": "राम्रो / ठीक-ठाक",
+      "example_sentence": "He earns a decent salary.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'decent'.",
+      "meaning_ne_on_tap": "राम्रो"
+    },
+    {
+      "id": 70,
+      "day": 7,
+      "word": "Definite",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "डे-फि-नट (DEF-uh-nuht)",
+      "meaning_ne_hi": "स्पष्ट र निश्चित / निश्चित",
+      "example_sentence": "We need a definite answer by Friday.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'definite'.",
+      "meaning_ne_on_tap": "स्पष्ट र निश्चित"
+    },
+    {
+      "id": 71,
+      "day": 8,
+      "word": "Delicate",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "डे-लि-कट (DEL-i-kuht)",
+      "meaning_ne_hi": "नाजुक / नाज़ुक",
+      "example_sentence": "Be careful, these glass cups are delicate.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'delicate'.",
+      "meaning_ne_on_tap": "नाजुक"
+    },
+    {
+      "id": 72,
+      "day": 8,
+      "word": "Desperate",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "डेस-प्रट (DES-pruht)",
+      "meaning_ne_hi": "अति आवश्यक / बेताब",
+      "example_sentence": "They were desperate for clean water.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'desperate'.",
+      "meaning_ne_on_tap": "अति आवश्यक"
+    },
+    {
+      "id": 73,
+      "day": 8,
+      "word": "Direct",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "डाइ-रेक्ट (di-REKT)",
+      "meaning_ne_hi": "सिधा / सीधा",
+      "example_sentence": "Is there a direct flight to Delhi?",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'direct'.",
+      "meaning_ne_on_tap": "सिधा"
+    },
+    {
+      "id": 74,
+      "day": 8,
+      "word": "Eager",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "ई-गर (EE-ger)",
+      "meaning_ne_hi": "उत्सुक / उत्सुक",
+      "example_sentence": "I am eager to learn new English words.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'eager'.",
+      "meaning_ne_on_tap": "उत्सुक"
+    },
+    {
+      "id": 75,
+      "day": 8,
+      "word": "Efficient",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "इ-फि-शन्ट (i-FISH-uhnt)",
+      "meaning_ne_hi": "दक्ष / कुशल",
+      "example_sentence": "Using AI is an efficient way to study.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'efficient'.",
+      "meaning_ne_on_tap": "दक्ष"
+    },
+    {
+      "id": 76,
+      "day": 8,
+      "word": "Embarrassed",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "इम्-ब्या-रस्ट (im-BAR-uhst)",
+      "meaning_ne_hi": "लज्जित / शर्मिंदा",
+      "example_sentence": "Don't feel embarrassed when you make a mistake.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'embarrassed'.",
+      "meaning_ne_on_tap": "लज्जित"
+    },
+    {
+      "id": 77,
+      "day": 8,
+      "word": "Enormous",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "इ-नोर-मस (i-NOR-muhs)",
+      "meaning_ne_hi": "विशाल / विशाल",
+      "example_sentence": "They made an enormous effort to finish on time.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'enormous'.",
+      "meaning_ne_on_tap": "विशाल"
+    },
+    {
+      "id": 78,
+      "day": 8,
+      "word": "Essential",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "इ-सेन्-शल (i-SEN-shuhl)",
+      "meaning_ne_hi": "अत्यावश्यक / आवश्यक",
+      "example_sentence": "Water is essential for human life.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'essential'.",
+      "meaning_ne_on_tap": "अत्यावश्यक"
+    },
+    {
+      "id": 79,
+      "day": 8,
+      "word": "Exact",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "इग्-ज्याक्ट (ig-ZAKT)",
+      "meaning_ne_hi": "ठ्याक्कै / सटीक",
+      "example_sentence": "Tell me the exact time of the train.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'exact'.",
+      "meaning_ne_on_tap": "ठ्याक्कै"
+    },
+    {
+      "id": 80,
+      "day": 8,
+      "word": "Exhausted",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "इग्-जस्-टिड (ig-ZAWS-tid)",
+      "meaning_ne_hi": "धेरै थाकेको / बहुत थका हुआ",
+      "example_sentence": "I was exhausted after working for 12 hours.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'exhausted'.",
+      "meaning_ne_on_tap": "धेरै थाकेको"
+    },
+    {
+      "id": 81,
+      "day": 9,
+      "word": "Familiar",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "फ-मिल-यर (fuh-MIL-yer)",
+      "meaning_ne_hi": "परिचित / परिचित",
+      "example_sentence": "His face looks very familiar to me.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'familiar'.",
+      "meaning_ne_on_tap": "परिचित"
+    },
+    {
+      "id": 82,
+      "day": 9,
+      "word": "Flexible",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "फ्लेक्-सि-बल (FLEK-suh-buhl)",
+      "meaning_ne_hi": "लचिलो / लचीला",
+      "example_sentence": "My work schedule is quite flexible.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'flexible'.",
+      "meaning_ne_on_tap": "लचिलो"
+    },
+    {
+      "id": 83,
+      "day": 9,
+      "word": "Frequent",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "फ्री-क्वन्ट (FREE-kwuhnt)",
+      "meaning_ne_hi": "बारम्बार / बार-बार",
+      "example_sentence": "He is a frequent visitor to our shop.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'frequent'.",
+      "meaning_ne_on_tap": "बारम्बार"
+    },
+    {
+      "id": 84,
+      "day": 9,
+      "word": "Generous",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "जे-न-रस (JEN-er-uhs)",
+      "meaning_ne_hi": "दानी / उदार",
+      "example_sentence": "Thank you for your generous support.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'generous'.",
+      "meaning_ne_on_tap": "दानी"
+    },
+    {
+      "id": 85,
+      "day": 9,
+      "word": "Genuine",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "जेन्-यु-इन (JEN-yoo-in)",
+      "meaning_ne_hi": "असली / असली",
+      "example_sentence": "She showed genuine interest in helping us.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'genuine'.",
+      "meaning_ne_on_tap": "असली"
+    },
+    {
+      "id": 86,
+      "day": 9,
+      "word": "Grateful",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "ग्रेट-फुल (GRAYT-fuhl)",
+      "meaning_ne_hi": "कृतज्ञ / आभारी",
+      "example_sentence": "I am grateful to my parents for everything.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'grateful'.",
+      "meaning_ne_on_tap": "कृतज्ञ"
+    },
+    {
+      "id": 87,
+      "day": 9,
+      "word": "Guilty",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "गिल्-टी (GIL-tee)",
+      "meaning_ne_hi": "दोषी / दोषी",
+      "example_sentence": "He felt guilty for forgetting her birthday.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'guilty'.",
+      "meaning_ne_on_tap": "दोषी"
+    },
+    {
+      "id": 88,
+      "day": 9,
+      "word": "Harsh",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "हार्श (HARSH)",
+      "meaning_ne_hi": "कठोर / कठोर",
+      "example_sentence": "The winter weather here can be very harsh.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'harsh'.",
+      "meaning_ne_on_tap": "कठोर"
+    },
+    {
+      "id": 89,
+      "day": 9,
+      "word": "Immediate",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "इ-मी-डि-अट (i-MEE-dee-uht)",
+      "meaning_ne_hi": "तत्काल / तत्काल",
+      "example_sentence": "This problem needs immediate attention.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'immediate'.",
+      "meaning_ne_on_tap": "तत्काल"
+    },
+    {
+      "id": 90,
+      "day": 9,
+      "word": "Independent",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "इन्-डि-पेन्-डन्ट (in-di-PEN-duhnt)",
+      "meaning_ne_hi": "स्वतन्त्र / आत्मनिर्भर",
+      "example_sentence": "She wants to become financially independent.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'independent'.",
+      "meaning_ne_on_tap": "स्वतन्त्र"
+    },
+    {
+      "id": 91,
+      "day": 10,
+      "word": "Likely",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "लाइक्-ली (LYK-lee)",
+      "meaning_ne_hi": "सम्भावित / संभावित",
+      "example_sentence": "It is likely to rain this evening.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'likely'.",
+      "meaning_ne_on_tap": "सम्भावित"
+    },
+    {
+      "id": 92,
+      "day": 10,
+      "word": "Minor",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "माइ-नर (MY-ner)",
+      "meaning_ne_hi": "सानोतिनो / मामूली",
+      "example_sentence": "It was only a minor traffic accident.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'minor'.",
+      "meaning_ne_on_tap": "सानोतिनो"
+    },
+    {
+      "id": 93,
+      "day": 10,
+      "word": "Nervous",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "नर-भस (NUR-vuhs)",
+      "meaning_ne_hi": "डराएको / घबराया हुआ",
+      "example_sentence": "I always get nervous when speaking on stage.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'nervous'.",
+      "meaning_ne_on_tap": "डराएको"
+    },
+    {
+      "id": 94,
+      "day": 10,
+      "word": "Obvious",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "अब्-भि-अस (OB-vee-uhs)",
+      "meaning_ne_hi": "स्पष्ट / स्पष्ट",
+      "example_sentence": "The answer to the question was obvious.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'obvious'.",
+      "meaning_ne_on_tap": "स्पष्ट"
+    },
+    {
+      "id": 95,
+      "day": 10,
+      "word": "Patient",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "पे-शन्ट (PAY-shuhnt)",
+      "meaning_ne_hi": "धैर्यवान / धैर्यवान",
+      "example_sentence": "Be patient with yourself while learning a language.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'patient'.",
+      "meaning_ne_on_tap": "धैर्यवान"
+    },
+    {
+      "id": 96,
+      "day": 10,
+      "word": "Permanent",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "पर-म-नन्ट (PUR-muh-nuhnt)",
+      "meaning_ne_hi": "स्थायी / स्थायी",
+      "example_sentence": "He finally got a permanent job.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'permanent'.",
+      "meaning_ne_on_tap": "स्थायी"
+    },
+    {
+      "id": 97,
+      "day": 10,
+      "word": "Polite",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "प-लाइट (puh-LYT)",
+      "meaning_ne_hi": "विनम्र / विनम्र",
+      "example_sentence": "Using 'Could you' makes your English sound polite.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'polite'.",
+      "meaning_ne_on_tap": "विनम्र"
+    },
+    {
+      "id": 98,
+      "day": 10,
+      "word": "Practical",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "प्र्याक्-टि-कल (PRAK-ti-kuhl)",
+      "meaning_ne_hi": "व्यावहारिक / व्यावहारिक",
+      "example_sentence": "Give me some practical advice I can use today.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'practical'.",
+      "meaning_ne_on_tap": "व्यावहारिक"
+    },
+    {
+      "id": 99,
+      "day": 10,
+      "word": "Reliable",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "रि-लाइ-अ-बल (ri-LY-uh-buhl)",
+      "meaning_ne_hi": "भरपर्दो / भरोसेमंद",
+      "example_sentence": "She is the most reliable person in our office.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'reliable'.",
+      "meaning_ne_on_tap": "भरपर्दो"
+    },
+    {
+      "id": 100,
+      "day": 10,
+      "word": "Temporary",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "टेम्-प-रे-री (TEM-puh-rer-ee)",
+      "meaning_ne_hi": "अस्थायी / अस्थायी",
+      "example_sentence": "This is only a temporary solution.",
+      "meaning_en": "A key English adjective used in everyday and exam contexts: 'temporary'.",
+      "meaning_ne_on_tap": "अस्थायी"
+    },
+    {
+      "id": 101,
+      "day": 11,
+      "word": "Ability",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "अ-बि-लि-टी (uh-BIL-i-tee)",
+      "meaning_ne_hi": "क्षमता / क्षमता",
+      "example_sentence": "She has the ability to learn languages fast.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'ability'.",
+      "meaning_ne_on_tap": "क्षमता"
+    },
+    {
+      "id": 102,
+      "day": 11,
+      "word": "Advantage",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "अड-भान्-टिज (uhd-VAN-tij)",
+      "meaning_ne_hi": "फाइदा / लाभ",
+      "example_sentence": "Speaking English is a big career advantage.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'advantage'.",
+      "meaning_ne_on_tap": "फाइदा"
+    },
+    {
+      "id": 103,
+      "day": 11,
+      "word": "Advice",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "अड-भाइस (uhd-VYS)",
+      "meaning_ne_hi": "सल्लाह / सलाह",
+      "example_sentence": "My father gave me good advice.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'advice'.",
+      "meaning_ne_on_tap": "सल्लाह"
+    },
+    {
+      "id": 104,
+      "day": 11,
+      "word": "Agreement",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "अ-ग्री-मन्ट (uh-GREE-muhnt)",
+      "meaning_ne_hi": "सहमति / समझौता",
+      "example_sentence": "Both companies signed the agreement.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'agreement'.",
+      "meaning_ne_on_tap": "सहमति"
+    },
+    {
+      "id": 105,
+      "day": 11,
+      "word": "Amount",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "अ-माउन्ट (uh-MOWNT)",
+      "meaning_ne_hi": "मात्रा / राशि",
+      "example_sentence": "Save a small amount of money every month.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'amount'.",
+      "meaning_ne_on_tap": "मात्रा"
+    },
+    {
+      "id": 106,
+      "day": 11,
+      "word": "Appearance",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "अ-पिय-रन्स (uh-PEER-uhns)",
+      "meaning_ne_hi": "बाहिरी रूप / दिखावट",
+      "example_sentence": "Never judge a person by their appearance.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'appearance'.",
+      "meaning_ne_on_tap": "बाहिरी रूप"
+    },
+    {
+      "id": 107,
+      "day": 11,
+      "word": "Argument",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "आर्-ग्यु-मन्ट (AR-gyuh-muhnt)",
+      "meaning_ne_hi": "बहस / तर्क",
+      "example_sentence": "They had a loud argument about money.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'argument'.",
+      "meaning_ne_on_tap": "बहस"
+    },
+    {
+      "id": 108,
+      "day": 11,
+      "word": "Attention",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "अ-टेन्-शन (uh-TEN-shuhn)",
+      "meaning_ne_hi": "ध्यान / ध्यान",
+      "example_sentence": "Pay close attention to verb tenses.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'attention'.",
+      "meaning_ne_on_tap": "ध्यान"
+    },
+    {
+      "id": 109,
+      "day": 11,
+      "word": "Attitude",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "ए-टि-ट्यूड (AT-i-tood)",
+      "meaning_ne_hi": "दृष्टिकोण / रवैया",
+      "example_sentence": "A positive attitude helps you succeed.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'attitude'.",
+      "meaning_ne_on_tap": "दृष्टिकोण"
+    },
+    {
+      "id": 110,
+      "day": 11,
+      "word": "Background",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "ब्याक्-ग्राउन्ड (BAK-grownd)",
+      "meaning_ne_hi": "पृष्ठभूमि / पृष्ठभूमि",
+      "example_sentence": "He comes from a farming background.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'background'.",
+      "meaning_ne_on_tap": "पृष्ठभूमि"
+    },
+    {
+      "id": 111,
+      "day": 12,
+      "word": "Behavior",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "बि-हेभ-यर (bi-HAYV-yer)",
+      "meaning_ne_hi": "बानीव्यवहार / व्यवहार",
+      "example_sentence": "Good behavior is respected everywhere.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'behavior'.",
+      "meaning_ne_on_tap": "बानीव्यवहार"
+    },
+    {
+      "id": 112,
+      "day": 12,
+      "word": "Benefit",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "बे-नि-फिट (BEN-uh-fit)",
+      "meaning_ne_hi": "लाभ / लाभ",
+      "example_sentence": "Daily exercise has many health benefits.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'benefit'.",
+      "meaning_ne_on_tap": "लाभ"
+    },
+    {
+      "id": 113,
+      "day": 12,
+      "word": "Budget",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "ब-जट (BUJ-it)",
+      "meaning_ne_hi": "बजेट / बजट",
+      "example_sentence": "We must plan our monthly household budget.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'budget'.",
+      "meaning_ne_on_tap": "बजेट"
+    },
+    {
+      "id": 114,
+      "day": 12,
+      "word": "Cause",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "कज (KAWZ)",
+      "meaning_ne_hi": "कारण / कारण",
+      "example_sentence": "Smoking is a major cause of lung disease.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'cause'.",
+      "meaning_ne_on_tap": "कारण"
+    },
+    {
+      "id": 115,
+      "day": 12,
+      "word": "Choice",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "चोइस (CHOYS)",
+      "meaning_ne_hi": "छनोट / विकल्प",
+      "example_sentence": "Learning English was a smart choice.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'choice'.",
+      "meaning_ne_on_tap": "छनोट"
+    },
+    {
+      "id": 116,
+      "day": 12,
+      "word": "Circumstance",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "सर-कम-स्ट्यान्स (SUR-kuhm-stans)",
+      "meaning_ne_hi": "परिस्थिति / परिस्थिति",
+      "example_sentence": "Under normal circumstances, the office opens at 9.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'circumstance'.",
+      "meaning_ne_on_tap": "परिस्थिति"
+    },
+    {
+      "id": 117,
+      "day": 12,
+      "word": "Comment",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "क-मेन्ट (KOM-ent)",
+      "meaning_ne_hi": "टिप्पणी / टिप्पणी",
+      "example_sentence": "Does anyone have a comment on this plan?",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'comment'.",
+      "meaning_ne_on_tap": "टिप्पणी"
+    },
+    {
+      "id": 118,
+      "day": 12,
+      "word": "Community",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "क-म्यू-नि-टी (kuh-MYOO-ni-tee)",
+      "meaning_ne_hi": "समुदाय / समुदाय",
+      "example_sentence": "Our local community is very supportive.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'community'.",
+      "meaning_ne_on_tap": "समुदाय"
+    },
+    {
+      "id": 119,
+      "day": 12,
+      "word": "Condition",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "कन्-डि-शन (kuhn-DISH-uhn)",
+      "meaning_ne_hi": "अवस्था / स्थिति",
+      "example_sentence": "The used phone is in excellent condition.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'condition'.",
+      "meaning_ne_on_tap": "अवस्था"
+    },
+    {
+      "id": 120,
+      "day": 12,
+      "word": "Confidence",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "कन्-फि-डन्स (KON-fi-duhns)",
+      "meaning_ne_hi": "आत्मविश्वास / आत्मविश्वास",
+      "example_sentence": "Practice builds confidence when speaking.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'confidence'.",
+      "meaning_ne_on_tap": "आत्मविश्वास"
+    },
+    {
+      "id": 121,
+      "day": 13,
+      "word": "Connection",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "क-नेक्-शन (kuh-NEK-shuhn)",
+      "meaning_ne_hi": "सम्बन्ध / संपर्क",
+      "example_sentence": "The internet connection is slow today.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'connection'.",
+      "meaning_ne_on_tap": "सम्बन्ध"
+    },
+    {
+      "id": 122,
+      "day": 13,
+      "word": "Consequence",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "कन्-सि-क्वन्स (KON-si-kwuhns)",
+      "meaning_ne_hi": "परिणाम / परिणाम",
+      "example_sentence": "Every action has a consequence.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'consequence'.",
+      "meaning_ne_on_tap": "परिणाम"
+    },
+    {
+      "id": 123,
+      "day": 13,
+      "word": "Context",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "कन्-टेक्स्ट (KON-tekst)",
+      "meaning_ne_hi": "सन्दर्भ / संदर्भ",
+      "example_sentence": "Understand the meaning of a word from its context.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'context'.",
+      "meaning_ne_on_tap": "सन्दर्भ"
+    },
+    {
+      "id": 124,
+      "day": 13,
+      "word": "Contract",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "कन्-ट्र्याक्ट (KON-trakt)",
+      "meaning_ne_hi": "सम्झौता पत्र / अनुबंध",
+      "example_sentence": "Read the contract carefully before signing.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'contract'.",
+      "meaning_ne_on_tap": "सम्झौता पत्र"
+    },
+    {
+      "id": 125,
+      "day": 13,
+      "word": "Culture",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "कल्-चर (KUL-cher)",
+      "meaning_ne_hi": "संस्कृति / संस्कृति",
+      "example_sentence": "Nepal and India have a rich culture.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'culture'.",
+      "meaning_ne_on_tap": "संस्कृति"
+    },
+    {
+      "id": 126,
+      "day": 13,
+      "word": "Customer",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "कस्-ट-मर (KUS-tuh-mer)",
+      "meaning_ne_hi": "ग्राहक / ग्राहक",
+      "example_sentence": "The customer is always right.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'customer'.",
+      "meaning_ne_on_tap": "ग्राहक"
+    },
+    {
+      "id": 127,
+      "day": 13,
+      "word": "Damage",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "ड्या-मिज (DAM-ij)",
+      "meaning_ne_hi": "क्षति / नुकसान",
+      "example_sentence": "The storm caused heavy damage to crops.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'damage'.",
+      "meaning_ne_on_tap": "क्षति"
+    },
+    {
+      "id": 128,
+      "day": 13,
+      "word": "Deadline",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "डेड्-लाइन (DED-lyn)",
+      "meaning_ne_hi": "अन्तिम मिति / समय सीमा",
+      "example_sentence": "The deadline for submitting the form is Friday.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'deadline'.",
+      "meaning_ne_on_tap": "अन्तिम मिति"
+    },
+    {
+      "id": 129,
+      "day": 13,
+      "word": "Decision",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "डि-सि-जन (di-SIZH-uhn)",
+      "meaning_ne_hi": "निर्णय / निर्णय",
+      "example_sentence": "Taking a break was the right decision.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'decision'.",
+      "meaning_ne_on_tap": "निर्णय"
+    },
+    {
+      "id": 130,
+      "day": 13,
+      "word": "Detail",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "डी-टेल (DEE-tayl)",
+      "meaning_ne_hi": "विवरण / विवरण",
+      "example_sentence": "Please send me the details on WhatsApp.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'detail'.",
+      "meaning_ne_on_tap": "विवरण"
+    },
+    {
+      "id": 131,
+      "day": 14,
+      "word": "Difference",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "डिफ-रन्स (DIF-ruhns)",
+      "meaning_ne_hi": "फरक / अंतर",
+      "example_sentence": "What is the difference between 'will' and 'going to'?",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'difference'.",
+      "meaning_ne_on_tap": "फरक"
+    },
+    {
+      "id": 132,
+      "day": 14,
+      "word": "Direction",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "डाइ-रेक्-शन (di-REK-shuhn)",
+      "meaning_ne_hi": "दिशा / दिशा",
+      "example_sentence": "Can you give me directions to the bus station?",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'direction'.",
+      "meaning_ne_on_tap": "दिशा"
+    },
+    {
+      "id": 133,
+      "day": 14,
+      "word": "Disadvantage",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "डिस-अड-भान्-टिज (dis-uhd-VAN-tij)",
+      "meaning_ne_hi": "बेफाइदा / नुकसान",
+      "example_sentence": "One disadvantage of living in a big city is traffic.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'disadvantage'.",
+      "meaning_ne_on_tap": "बेफाइदा"
+    },
+    {
+      "id": 134,
+      "day": 14,
+      "word": "Discussion",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "डि-स्क-शन (di-SKUSH-uhn)",
+      "meaning_ne_hi": "छलफल / चर्चा",
+      "example_sentence": "We had a productive discussion about the project.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'discussion'.",
+      "meaning_ne_on_tap": "छलफल"
+    },
+    {
+      "id": 135,
+      "day": 14,
+      "word": "Effort",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "ए-फर्ट (EF-ert)",
+      "meaning_ne_hi": "प्रयास / प्रयास",
+      "example_sentence": "Put your best effort into learning every day.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'effort'.",
+      "meaning_ne_on_tap": "प्रयास"
+    },
+    {
+      "id": 136,
+      "day": 14,
+      "word": "Emergency",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "इ-मर-जन्-सी (i-MUR-juhn-see)",
+      "meaning_ne_hi": "आपतकालीन अवस्था / आपातकाल",
+      "example_sentence": "Call 100 in case of a police emergency.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'emergency'.",
+      "meaning_ne_on_tap": "आपतकालीन अवस्था"
+    },
+    {
+      "id": 137,
+      "day": 14,
+      "word": "Environment",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "इन्-भाइ-रन्-मन्ट (in-VY-ruhn-muhnt)",
+      "meaning_ne_hi": "वातावरण / पर्यावरण",
+      "example_sentence": "We must protect our natural environment.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'environment'.",
+      "meaning_ne_on_tap": "वातावरण"
+    },
+    {
+      "id": 138,
+      "day": 14,
+      "word": "Equipment",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "इ-क्विप्-मन्ट (i-KWIP-muhnt)",
+      "meaning_ne_hi": "उपकरण / उपकरण",
+      "example_sentence": "The hospital bought modern medical equipment.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'equipment'.",
+      "meaning_ne_on_tap": "उपकरण"
+    },
+    {
+      "id": 139,
+      "day": 14,
+      "word": "Evidence",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "ए-भि-डन्स (EV-i-duhns)",
+      "meaning_ne_hi": "प्रमाण / सबूत",
+      "example_sentence": "The police found clear evidence at the scene.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'evidence'.",
+      "meaning_ne_on_tap": "प्रमाण"
+    },
+    {
+      "id": 140,
+      "day": 14,
+      "word": "Exception",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "इक्-सेप्-शन (ik-SEP-shuhn)",
+      "meaning_ne_hi": "अपवाद / अपवाद",
+      "example_sentence": "Everyone must attend, with no exceptions.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'exception'.",
+      "meaning_ne_on_tap": "अपवाद"
+    },
+    {
+      "id": 141,
+      "day": 15,
+      "word": "Excuse",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "इक्-स्क्यूज् (ik-SKYOOS)",
+      "meaning_ne_hi": "बहाना / बहाना",
+      "example_sentence": "Stop making excuses and start practicing!",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'excuse'.",
+      "meaning_ne_on_tap": "बहाना"
+    },
+    {
+      "id": 142,
+      "day": 15,
+      "word": "Expectation",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "एक्-स्पेक्-टे-शन (ek-spek-TAY-shuhn)",
+      "meaning_ne_hi": "अपेक्षा / अपेक्षा",
+      "example_sentence": "The movie was better than my expectations.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'expectation'.",
+      "meaning_ne_on_tap": "अपेक्षा"
+    },
+    {
+      "id": 143,
+      "day": 15,
+      "word": "Experience",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "इक्-स्पि-रि-अन्स (ik-SPEER-ee-uhns)",
+      "meaning_ne_hi": "अनुभव / अनुभव",
+      "example_sentence": "She has five years of teaching experience.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'experience'.",
+      "meaning_ne_on_tap": "अनुभव"
+    },
+    {
+      "id": 144,
+      "day": 15,
+      "word": "Explanation",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "एक्-स्प्ल-ने-शन (ek-spluh-NAY-shuhn)",
+      "meaning_ne_hi": "व्याख्या / स्पष्टीकरण",
+      "example_sentence": "Thank you for the clear explanation.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'explanation'.",
+      "meaning_ne_on_tap": "व्याख्या"
+    },
+    {
+      "id": 145,
+      "day": 15,
+      "word": "Feature",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "फी-चर (FEE-cher)",
+      "meaning_ne_hi": "विशेषता / विशेषता",
+      "example_sentence": "Voice chat is the best feature of this app.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'feature'.",
+      "meaning_ne_on_tap": "विशेषता"
+    },
+    {
+      "id": 146,
+      "day": 15,
+      "word": "Feedback",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "फीड्-ब्याक (FEED-bak)",
+      "meaning_ne_hi": "प्रतिक्रिया / प्रतिक्रिया",
+      "example_sentence": "The AI gives instant feedback on my grammar.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'feedback'.",
+      "meaning_ne_on_tap": "प्रतिक्रिया"
+    },
+    {
+      "id": 147,
+      "day": 15,
+      "word": "Goal",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "गोल (GOHL)",
+      "meaning_ne_hi": "लक्ष्य / लक्ष्य",
+      "example_sentence": "My goal is to speak fluent English in 30 days.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'goal'.",
+      "meaning_ne_on_tap": "लक्ष्य"
+    },
+    {
+      "id": 148,
+      "day": 15,
+      "word": "Habit",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "ह्या-बिट (HAB-it)",
+      "meaning_ne_hi": "बानी / आदत",
+      "example_sentence": "Reading for 15 minutes a day is a great habit.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'habit'.",
+      "meaning_ne_on_tap": "बानी"
+    },
+    {
+      "id": 149,
+      "day": 15,
+      "word": "Improvement",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "इम्-प्रूभ्-मन्ट (im-PROOV-muhnt)",
+      "meaning_ne_hi": "सुधार / सुधार",
+      "example_sentence": "I see a big improvement in your pronunciation.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'improvement'.",
+      "meaning_ne_on_tap": "सुधार"
+    },
+    {
+      "id": 150,
+      "day": 15,
+      "word": "Incident",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "इन्-सि-डन्ट (IN-si-duhnt)",
+      "meaning_ne_hi": "घटना / घटना",
+      "example_sentence": "He told us about a funny incident from school.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'incident'.",
+      "meaning_ne_on_tap": "घटना"
+    },
+    {
+      "id": 151,
+      "day": 16,
+      "word": "Income",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "इन्-कम (IN-kum)",
+      "meaning_ne_hi": "आम्दानी / आय",
+      "example_sentence": "Better English skills can increase your income.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'income'.",
+      "meaning_ne_on_tap": "आम्दानी"
+    },
+    {
+      "id": 152,
+      "day": 16,
+      "word": "Influence",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "इन्-फ्लु-अन्स (IN-floo-uhns)",
+      "meaning_ne_hi": "प्रभाव / प्रभाव",
+      "example_sentence": "Good friends have a positive influence on us.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'influence'.",
+      "meaning_ne_on_tap": "प्रभाव"
+    },
+    {
+      "id": 153,
+      "day": 16,
+      "word": "Instruction",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "इन्-स्ट्रक्-शन (in-STRUK-shuhn)",
+      "meaning_ne_hi": "निर्देशन / निर्देश",
+      "example_sentence": "Follow the instructions step by step.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'instruction'.",
+      "meaning_ne_on_tap": "निर्देशन"
+    },
+    {
+      "id": 154,
+      "day": 16,
+      "word": "Intention",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "इन्-टेन्-शन (in-TEN-shuhn)",
+      "meaning_ne_hi": "इरादा / इरादा",
+      "example_sentence": "I have no intention of quitting.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'intention'.",
+      "meaning_ne_on_tap": "इरादा"
+    },
+    {
+      "id": 155,
+      "day": 16,
+      "word": "Issue",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "इ-शू (ISH-oo)",
+      "meaning_ne_hi": "समस्या / मुद्दा",
+      "example_sentence": "We resolved the technical issue quickly.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'issue'.",
+      "meaning_ne_on_tap": "समस्या"
+    },
+    {
+      "id": 156,
+      "day": 16,
+      "word": "Knowledge",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "न-लिज (NOL-ij - 'k' is silent!)",
+      "meaning_ne_hi": "ज्ञान / ज्ञान",
+      "example_sentence": "Practical knowledge is more useful than theory.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'knowledge'.",
+      "meaning_ne_on_tap": "ज्ञान"
+    },
+    {
+      "id": 157,
+      "day": 16,
+      "word": "Limit",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "लि-मिट (LIM-it)",
+      "meaning_ne_hi": "सीमा / सीमा",
+      "example_sentence": "There is a speed limit on this highway.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'limit'.",
+      "meaning_ne_on_tap": "सीमा"
+    },
+    {
+      "id": 158,
+      "day": 16,
+      "word": "Method",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "मे-थड (METH-uhd)",
+      "meaning_ne_hi": "विधि / तरीका",
+      "example_sentence": "This 4-step method makes learning easy.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'method'.",
+      "meaning_ne_on_tap": "विधि"
+    },
+    {
+      "id": 159,
+      "day": 16,
+      "word": "Mistake",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "मि-स्टेक (mi-STAYK)",
+      "meaning_ne_hi": "गल्ती / गलती",
+      "example_sentence": "Every mistake teaches you something new.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'mistake'.",
+      "meaning_ne_on_tap": "गल्ती"
+    },
+    {
+      "id": 160,
+      "day": 16,
+      "word": "Opportunity",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "अ-पर-च्यू-नि-टी (op-er-TOO-ni-tee)",
+      "meaning_ne_hi": "अवसर / अवसर",
+      "example_sentence": "Don't miss this golden opportunity.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'opportunity'.",
+      "meaning_ne_on_tap": "अवसर"
+    },
+    {
+      "id": 161,
+      "day": 17,
+      "word": "Option",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "अप्-शन (OP-shuhn)",
+      "meaning_ne_hi": "विकल्प / विकल्प",
+      "example_sentence": "You have two options: study now or regret later.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'option'.",
+      "meaning_ne_on_tap": "विकल्प"
+    },
+    {
+      "id": 162,
+      "day": 17,
+      "word": "Pattern",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "प्या-टर्न (PAT-ern)",
+      "meaning_ne_hi": "ढाँचा / पैटर्न",
+      "example_sentence": "Notice the grammar pattern in these sentences.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'pattern'.",
+      "meaning_ne_on_tap": "ढाँचा"
+    },
+    {
+      "id": 163,
+      "day": 17,
+      "word": "Permission",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "पर-मि-शन (per-MISH-uhn)",
+      "meaning_ne_hi": "अनुमति / अनुमति",
+      "example_sentence": "Ask for permission before entering the room.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'permission'.",
+      "meaning_ne_on_tap": "अनुमति"
+    },
+    {
+      "id": 164,
+      "day": 17,
+      "word": "Possibility",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "प-सि-बि-लि-टी (pos-uh-BIL-i-tee)",
+      "meaning_ne_hi": "सम्भावना / संभावना",
+      "example_sentence": "There is a strong possibility of rain today.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'possibility'.",
+      "meaning_ne_on_tap": "सम्भावना"
+    },
+    {
+      "id": 165,
+      "day": 17,
+      "word": "Preparation",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "प्रे-प-रे-शन (prep-uh-RAY-shuhn)",
+      "meaning_ne_hi": "तयारी / तैयारी",
+      "example_sentence": "Good preparation prevents poor performance.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'preparation'.",
+      "meaning_ne_on_tap": "तयारी"
+    },
+    {
+      "id": 166,
+      "day": 17,
+      "word": "Pressure",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "प्रे-शर (PRESH-er)",
+      "meaning_ne_hi": "दबाब / दबाव",
+      "example_sentence": "He works well even under high pressure.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'pressure'.",
+      "meaning_ne_on_tap": "दबाब"
+    },
+    {
+      "id": 167,
+      "day": 17,
+      "word": "Priority",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "प्राइ-अ-रि-टी (pry-OR-i-tee)",
+      "meaning_ne_hi": "प्राथमिकता / प्राथमिकता",
+      "example_sentence": "Learning English is my top priority this month.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'priority'.",
+      "meaning_ne_on_tap": "प्राथमिकता"
+    },
+    {
+      "id": 168,
+      "day": 17,
+      "word": "Process",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "प्र-सेस (PROS-es)",
+      "meaning_ne_hi": "प्रक्रिया / प्रक्रिया",
+      "example_sentence": "Learning a language is a gradual process.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'process'.",
+      "meaning_ne_on_tap": "प्रक्रिया"
+    },
+    {
+      "id": 169,
+      "day": 17,
+      "word": "Progress",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "प्र-ग्रेस (PROG-res)",
+      "meaning_ne_hi": "प्रगति / प्रगति",
+      "example_sentence": "Check your daily progress in the app.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'progress'.",
+      "meaning_ne_on_tap": "प्रगति"
+    },
+    {
+      "id": 170,
+      "day": 17,
+      "word": "Purpose",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "पर-पस (PUR-puhs)",
+      "meaning_ne_hi": "उद्देश्य / उद्देश्य",
+      "example_sentence": "What is the purpose of your visit?",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'purpose'.",
+      "meaning_ne_on_tap": "उद्देश्य"
+    },
+    {
+      "id": 171,
+      "day": 18,
+      "word": "Quality",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "क्वा-लि-टी (KWOL-i-tee)",
+      "meaning_ne_hi": "गुणस्तर / गुणवत्ता",
+      "example_sentence": "Focus on the quality of your practice.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'quality'.",
+      "meaning_ne_on_tap": "गुणस्तर"
+    },
+    {
+      "id": 172,
+      "day": 18,
+      "word": "Reaction",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "रि-एक्-शन (ree-AK-shuhn)",
+      "meaning_ne_hi": "प्रतिक्रिया / प्रतिक्रिया",
+      "example_sentence": "What was her reaction to the good news?",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'reaction'.",
+      "meaning_ne_on_tap": "प्रतिक्रिया"
+    },
+    {
+      "id": 173,
+      "day": 18,
+      "word": "Reality",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "रि-ए-लि-टी (ree-AL-i-tee)",
+      "meaning_ne_hi": "वास्तविकता / वास्तविकता",
+      "example_sentence": "Turn your dreams into reality.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'reality'.",
+      "meaning_ne_on_tap": "वास्तविकता"
+    },
+    {
+      "id": 174,
+      "day": 18,
+      "word": "Relationship",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "रि-ले-शन-शिप (ri-LAY-shuhn-ship)",
+      "meaning_ne_hi": "सम्बन्ध / रिश्ता",
+      "example_sentence": "Trust is the foundation of any relationship.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'relationship'.",
+      "meaning_ne_on_tap": "सम्बन्ध"
+    },
+    {
+      "id": 175,
+      "day": 18,
+      "word": "Request",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "रि-क्वेस्ट (ri-KWEST)",
+      "meaning_ne_hi": "अनुरोध / अनुरोध",
+      "example_sentence": "The manager approved my leave request.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'request'.",
+      "meaning_ne_on_tap": "अनुरोध"
+    },
+    {
+      "id": 176,
+      "day": 18,
+      "word": "Requirement",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "रि-क्वायर-मन्ट (ri-KWYR-muhnt)",
+      "meaning_ne_hi": "आवश्यकता / आवश्यकता",
+      "example_sentence": "Basic English is a requirement for this job.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'requirement'.",
+      "meaning_ne_on_tap": "आवश्यकता"
+    },
+    {
+      "id": 177,
+      "day": 18,
+      "word": "Resource",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "री-सोर्स (REE-sors)",
+      "meaning_ne_hi": "स्रोत / संसाधन",
+      "example_sentence": "This app is a great resource for students.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'resource'.",
+      "meaning_ne_on_tap": "स्रोत"
+    },
+    {
+      "id": 178,
+      "day": 18,
+      "word": "Responsibility",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "रि-स्पन्-सि-बि-लि-टी (ri-spon-suh-BIL-i-tee)",
+      "meaning_ne_hi": "जिम्मेवारी / ज़िम्मेदारी",
+      "example_sentence": "It is my responsibility to finish this work.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'responsibility'.",
+      "meaning_ne_on_tap": "जिम्मेवारी"
+    },
+    {
+      "id": 179,
+      "day": 18,
+      "word": "Result",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "रि-जल्ट (ri-ZULT)",
+      "meaning_ne_hi": "नतिजा / परिणाम",
+      "example_sentence": "Hard work always brings good results.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'result'.",
+      "meaning_ne_on_tap": "नतिजा"
+    },
+    {
+      "id": 180,
+      "day": 18,
+      "word": "Risk",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "रिस्क (RISK)",
+      "meaning_ne_hi": "जोखिम / जोखिम",
+      "example_sentence": "Don't take unnecessary risks while driving.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'risk'.",
+      "meaning_ne_on_tap": "जोखिम"
+    },
+    {
+      "id": 181,
+      "day": 19,
+      "word": "Routine",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "रू-टीन (roo-TEEN)",
+      "meaning_ne_hi": "दैनिकी / दिनचर्या",
+      "example_sentence": "Follow your 1-hour daily study routine.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'routine'.",
+      "meaning_ne_on_tap": "दैनिकी"
+    },
+    {
+      "id": 182,
+      "day": 19,
+      "word": "Schedule",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "स्के-जूल (SKEJ-ool)",
+      "meaning_ne_hi": "तालिका / समय-सारणी",
+      "example_sentence": "Check your daily schedule every morning.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'schedule'.",
+      "meaning_ne_on_tap": "तालिका"
+    },
+    {
+      "id": 183,
+      "day": 19,
+      "word": "Solution",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "स-लू-शन (suh-LOO-shuhn)",
+      "meaning_ne_hi": "समाधान / समाधान",
+      "example_sentence": "Every problem has a simple solution.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'solution'.",
+      "meaning_ne_on_tap": "समाधान"
+    },
+    {
+      "id": 184,
+      "day": 19,
+      "word": "Source",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "सोर्स (SORS)",
+      "meaning_ne_hi": "स्रोत / स्रोत",
+      "example_sentence": "Books are a wonderful source of knowledge.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'source'.",
+      "meaning_ne_on_tap": "स्रोत"
+    },
+    {
+      "id": 185,
+      "day": 19,
+      "word": "Strategy",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "स्ट्र्या-ट-जी (STRAT-uh-jee)",
+      "meaning_ne_hi": "रणनीति / रणनीति",
+      "example_sentence": "We need a smart strategy to learn fast.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'strategy'.",
+      "meaning_ne_on_tap": "रणनीति"
+    },
+    {
+      "id": 186,
+      "day": 19,
+      "word": "Structure",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "स्ट्रक्-चर (STRUK-cher)",
+      "meaning_ne_hi": "संरचना / संरचना",
+      "example_sentence": "Learn the basic sentence structure first.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'structure'.",
+      "meaning_ne_on_tap": "संरचना"
+    },
+    {
+      "id": 187,
+      "day": 19,
+      "word": "Suggestion",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "स-जेस्-चन (suhg-JES-chuhn)",
+      "meaning_ne_hi": "सुझाव / सुझाव",
+      "example_sentence": "Thank you for your helpful suggestion.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'suggestion'.",
+      "meaning_ne_on_tap": "सुझाव"
+    },
+    {
+      "id": 188,
+      "day": 19,
+      "word": "Support",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "स-पोर्ट (suh-PORT)",
+      "meaning_ne_hi": "सहयोग / समर्थन",
+      "example_sentence": "I achieved this with my family's support.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'support'.",
+      "meaning_ne_on_tap": "सहयोग"
+    },
+    {
+      "id": 189,
+      "day": 19,
+      "word": "Task",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "टास्क (TASK)",
+      "meaning_ne_hi": "कार्य / कार्य",
+      "example_sentence": "Complete today's grammar task before sleeping.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'task'.",
+      "meaning_ne_on_tap": "कार्य"
+    },
+    {
+      "id": 190,
+      "day": 19,
+      "word": "Topic",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "ट-पिक (TOP-ik)",
+      "meaning_ne_hi": "विषय / विषय",
+      "example_sentence": "Today's topic is Present Perfect Tense.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'topic'.",
+      "meaning_ne_on_tap": "विषय"
+    },
+    {
+      "id": 191,
+      "day": 20,
+      "word": "Trend",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "ट्रेन्ड (TREND)",
+      "meaning_ne_hi": "प्रचलन / चलन",
+      "example_sentence": "Learning with AI apps is a growing trend.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'trend'.",
+      "meaning_ne_on_tap": "प्रचलन"
+    },
+    {
+      "id": 192,
+      "day": 20,
+      "word": "Value",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "भ्याल्-यू (VAL-yoo)",
+      "meaning_ne_hi": "मूल्य / महत्व",
+      "example_sentence": "Time has great value; don't waste it.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'value'.",
+      "meaning_ne_on_tap": "मूल्य"
+    },
+    {
+      "id": 193,
+      "day": 20,
+      "word": "Variety",
+      "part_of_speech": "Noun",
+      "pronunciation_guide": "भ-राइ-अ-टी (vuh-RY-i-tee)",
+      "meaning_ne_hi": "विविधता / विविधता",
+      "example_sentence": "The shop sells a wide variety of fruits.",
+      "meaning_en": "A key English noun used in everyday and exam contexts: 'variety'.",
+      "meaning_ne_on_tap": "विविधता"
+    },
+    {
+      "id": 194,
+      "day": 20,
+      "word": "Expect",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "इक्-स्पेक्ट (ik-SPEKT)",
+      "meaning_ne_hi": "अपेक्षा गर्नु / उम्मीद करना",
+      "example_sentence": "I expect to finish the book by Sunday.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'expect'.",
+      "meaning_ne_on_tap": "अपेक्षा गर्नु"
+    },
+    {
+      "id": 195,
+      "day": 20,
+      "word": "Explain",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "इक्-स्प्लेन (ik-SPLAYN)",
+      "meaning_ne_hi": "बुझाउनु / समझाना",
+      "example_sentence": "Can you explain this rule in simple words?",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'explain'.",
+      "meaning_ne_on_tap": "बुझाउनु"
+    },
+    {
+      "id": 196,
+      "day": 20,
+      "word": "Handle",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "ह्यान्-डल (HAN-dl)",
+      "meaning_ne_hi": "सम्हाल्नु / संभालना",
+      "example_sentence": "She knows how to handle difficult customers.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'handle'.",
+      "meaning_ne_on_tap": "सम्हाल्नु"
+    },
+    {
+      "id": 197,
+      "day": 20,
+      "word": "Improve",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "इम्-प्रूभ (im-PROOV)",
+      "meaning_ne_hi": "सुधार गर्नु / सुधारना",
+      "example_sentence": "My speaking has improved a lot this week.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'improve'.",
+      "meaning_ne_on_tap": "सुधार गर्नु"
+    },
+    {
+      "id": 198,
+      "day": 20,
+      "word": "Include",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "इन्-क्लूड (in-KLOOD)",
+      "meaning_ne_hi": "समावेश गर्नु / शामिल करना",
+      "example_sentence": "Does the price include breakfast?",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'include'.",
+      "meaning_ne_on_tap": "समावेश गर्नु"
+    },
+    {
+      "id": 199,
+      "day": 20,
+      "word": "Increase",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "इन्-क्रीस (in-KREES)",
+      "meaning_ne_hi": "बढाउनु / बढ़ाना",
+      "example_sentence": "Daily reading will increase your speed.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'increase'.",
+      "meaning_ne_on_tap": "बढाउनु"
+    },
+    {
+      "id": 200,
+      "day": 20,
+      "word": "Organize",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "ओर्-ग-नाइज् (OR-guh-nyz)",
+      "meaning_ne_hi": "व्यवस्थित गर्नु / व्यवस्थित करना",
+      "example_sentence": "Organize your notes by week.",
+      "meaning_en": "A key English verb used in everyday and exam contexts: 'organize'.",
+      "meaning_ne_on_tap": "व्यवस्थित गर्नु"
+    },
+    {
+      "id": 201,
+      "day": 21,
+      "word": "Actually",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "एक्-चु-अ-ली (AK-choo-uh-lee)",
+      "meaning_ne_hi": "वास्तवमा / वास्तव में",
+      "example_sentence": "I thought he was angry, but actually he was tired.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'actually'.",
+      "meaning_ne_on_tap": "वास्तवमा"
+    },
+    {
+      "id": 202,
+      "day": 21,
+      "word": "Almost",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "अल-मोस्ट (AWL-mohst)",
+      "meaning_ne_hi": "झन्डै / लगभग",
+      "example_sentence": "I have almost finished my 30-day course.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'almost'.",
+      "meaning_ne_on_tap": "झन्डै"
+    },
+    {
+      "id": 203,
+      "day": 21,
+      "word": "Although",
+      "part_of_speech": "Conjunction",
+      "pronunciation_guide": "अल-दो (awl-THOH)",
+      "meaning_ne_hi": "यद्यपि / हालांकि",
+      "example_sentence": "Although it was cold, we went for a walk.",
+      "meaning_en": "A key English conjunction used in everyday and exam contexts: 'although'.",
+      "meaning_ne_on_tap": "यद्यपि"
+    },
+    {
+      "id": 204,
+      "day": 21,
+      "word": "Apparently",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "अ-प्या-रन्ट-ली (uh-PAR-uhnt-lee)",
+      "meaning_ne_hi": "स्पष्ट रूपमा / जाहिर तौर पर",
+      "example_sentence": "Apparently, the flight is delayed by an hour.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'apparently'.",
+      "meaning_ne_on_tap": "स्पष्ट रूपमा"
+    },
+    {
+      "id": 205,
+      "day": 21,
+      "word": "Approximately",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "अ-प्रक्-सि-मट-ली (uh-PROK-suh-muht-lee)",
+      "meaning_ne_hi": "लगभग / लगभग",
+      "example_sentence": "The journey takes approximately two hours.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'approximately'.",
+      "meaning_ne_on_tap": "लगभग"
+    },
+    {
+      "id": 206,
+      "day": 21,
+      "word": "Basically",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "बे-सिक-ली (BAY-sik-lee)",
+      "meaning_ne_hi": "मूल रूपमा / मूल रूप से",
+      "example_sentence": "Basically, English tenses show time and action.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'basically'.",
+      "meaning_ne_on_tap": "मूल रूपमा"
+    },
+    {
+      "id": 207,
+      "day": 21,
+      "word": "Besides",
+      "part_of_speech": "Preposition/Adv",
+      "pronunciation_guide": "बि-साइड्ज् (bi-SYDZ)",
+      "meaning_ne_hi": "यसका साथै / इसके अलावा",
+      "example_sentence": "Besides English, she also speaks Nepali and Hindi.",
+      "meaning_en": "A key English preposition/adv used in everyday and exam contexts: 'besides'.",
+      "meaning_ne_on_tap": "यसका साथै"
+    },
+    {
+      "id": 208,
+      "day": 21,
+      "word": "Certainly",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "सर-टन्-ली (SUR-tn-lee)",
+      "meaning_ne_hi": "निश्चित रूपमा / निश्चित रूप से",
+      "example_sentence": "I will certainly help you prepare.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'certainly'.",
+      "meaning_ne_on_tap": "निश्चित रूपमा"
+    },
+    {
+      "id": 209,
+      "day": 21,
+      "word": "Clearly",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "क्लियर-ली (KLEER-lee)",
+      "meaning_ne_hi": "स्पष्ट रूपमा / स्पष्ट रूप से",
+      "example_sentence": "Please speak slowly and clearly.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'clearly'.",
+      "meaning_ne_on_tap": "स्पष्ट रूपमा"
+    },
+    {
+      "id": 210,
+      "day": 21,
+      "word": "Completely",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "कम्-प्लीट-ली (kuhm-PLEET-lee)",
+      "meaning_ne_hi": "पूर्ण रूपमा / पूरी तरह से",
+      "example_sentence": "I completely understand the rule now.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'completely'.",
+      "meaning_ne_on_tap": "पूर्ण रूपमा"
+    },
+    {
+      "id": 211,
+      "day": 22,
+      "word": "Constantly",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "कन्-स्टन्ट-ली (KON-stuhnt-lee)",
+      "meaning_ne_hi": "निरन्तर / लगातार",
+      "example_sentence": "Technology is constantly changing.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'constantly'.",
+      "meaning_ne_on_tap": "निरन्तर"
+    },
+    {
+      "id": 212,
+      "day": 22,
+      "word": "Currently",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "क-रन्ट-ली (KUR-uhnt-lee)",
+      "meaning_ne_hi": "हाल / वर्तमान में",
+      "example_sentence": "I am currently learning English on my phone.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'currently'.",
+      "meaning_ne_on_tap": "हाल"
+    },
+    {
+      "id": 213,
+      "day": 22,
+      "word": "Definitely",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "डे-फि-नट-ली (DEF-uh-nuht-lee)",
+      "meaning_ne_hi": "पक्कै पनि / निश्चित रूप से",
+      "example_sentence": "You will definitely pass the test.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'definitely'.",
+      "meaning_ne_on_tap": "पक्कै पनि"
+    },
+    {
+      "id": 214,
+      "day": 22,
+      "word": "Despite",
+      "part_of_speech": "Preposition",
+      "pronunciation_guide": "डि-स्पाइट (di-SPYT)",
+      "meaning_ne_hi": "बावजुद / के बावजूद",
+      "example_sentence": "Despite the rain, everyone arrived on time.",
+      "meaning_en": "A key English preposition used in everyday and exam contexts: 'despite'.",
+      "meaning_ne_on_tap": "बावजुद"
+    },
+    {
+      "id": 215,
+      "day": 22,
+      "word": "Directly",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "डाइ-रेक्ट-ली (di-REKT-lee)",
+      "meaning_ne_hi": "सिधै / सीधे",
+      "example_sentence": "Go directly to the main office.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'directly'.",
+      "meaning_ne_on_tap": "सिधै"
+    },
+    {
+      "id": 216,
+      "day": 22,
+      "word": "Eventually",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "इ-भेन्-चु-अ-ली (i-VEN-choo-uh-lee)",
+      "meaning_ne_hi": "अन्ततः / अंततः",
+      "example_sentence": "Keep practicing, and eventually you will be fluent.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'eventually'.",
+      "meaning_ne_on_tap": "अन्ततः"
+    },
+    {
+      "id": 217,
+      "day": 22,
+      "word": "Exactly",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "इग्-ज्याक्ट-ली (ig-ZAKT-lee)",
+      "meaning_ne_hi": "ठ्याक्कै / बिल्कुल",
+      "example_sentence": "That is exactly what I wanted to say!",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'exactly'.",
+      "meaning_ne_on_tap": "ठ्याक्कै"
+    },
+    {
+      "id": 218,
+      "day": 22,
+      "word": "Extremely",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "इक्-स्ट्रीम-ली (ik-STREEM-lee)",
+      "meaning_ne_hi": "अत्यन्त / अत्यंत",
+      "example_sentence": "This pronunciation guide is extremely helpful.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'extremely'.",
+      "meaning_ne_on_tap": "अत्यन्त"
+    },
+    {
+      "id": 219,
+      "day": 22,
+      "word": "Fairly",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "फेयर-ली (FAIR-lee)",
+      "meaning_ne_hi": "राम्रै / काफी",
+      "example_sentence": "The test was fairly easy.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'fairly'.",
+      "meaning_ne_on_tap": "राम्रै"
+    },
+    {
+      "id": 220,
+      "day": 22,
+      "word": "Finally",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "फाइ-न-ली (FY-nuh-lee)",
+      "meaning_ne_hi": "अन्तमा / आखिरकार",
+      "example_sentence": "After a month of study, I finally feel confident.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'finally'.",
+      "meaning_ne_on_tap": "अन्तमा"
+    },
+    {
+      "id": 221,
+      "day": 23,
+      "word": "Fortunately",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "फोर-चु-नट-ली (FOR-chuh-nuht-lee)",
+      "meaning_ne_hi": "भाग्यवश / सौभाग्य से",
+      "example_sentence": "Fortunately, I found my lost keys.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'fortunately'.",
+      "meaning_ne_on_tap": "भाग्यवश"
+    },
+    {
+      "id": 222,
+      "day": 23,
+      "word": "Frequently",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "फ्री-क्वन्ट-ली (FREE-kwuhnt-lee)",
+      "meaning_ne_hi": "प्रायः / अक्सर",
+      "example_sentence": "Review these words frequently.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'frequently'.",
+      "meaning_ne_on_tap": "प्रायः"
+    },
+    {
+      "id": 223,
+      "day": 23,
+      "word": "Generally",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "जे-न-र-ली (JEN-er-uh-lee)",
+      "meaning_ne_hi": "सामान्यतया / आमतौर पर",
+      "example_sentence": "Generally, I study English at 7 AM.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'generally'.",
+      "meaning_ne_on_tap": "सामान्यतया"
+    },
+    {
+      "id": 224,
+      "day": 23,
+      "word": "Gradually",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "ग्र्या-जु-अ-ली (GRAJ-oo-uh-lee)",
+      "meaning_ne_hi": "बिस्तारै / धीरे-धीरे",
+      "example_sentence": "Your vocabulary will gradually expand.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'gradually'.",
+      "meaning_ne_on_tap": "बिस्तारै"
+    },
+    {
+      "id": 225,
+      "day": 23,
+      "word": "Hardly",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "हार्ड-ली (HARD-lee)",
+      "meaning_ne_hi": "मुस्किलले / मुश्किल से",
+      "example_sentence": "I hardly ever watch TV nowadays.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'hardly'.",
+      "meaning_ne_on_tap": "मुस्किलले"
+    },
+    {
+      "id": 226,
+      "day": 23,
+      "word": "However",
+      "part_of_speech": "Adverb/Conj",
+      "pronunciation_guide": "हाउ-ए-भर (how-EV-er)",
+      "meaning_ne_hi": "यद्यपि / हालांकि",
+      "example_sentence": "It was raining; however, we played football.",
+      "meaning_en": "A key English adverb/conj used in everyday and exam contexts: 'however'.",
+      "meaning_ne_on_tap": "यद्यपि"
+    },
+    {
+      "id": 227,
+      "day": 23,
+      "word": "Immediately",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "इ-मी-डि-अट-ली (i-MEE-dee-uht-lee)",
+      "meaning_ne_hi": "तुरुन्तै / तुरंत",
+      "example_sentence": "Reply to the message immediately.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'immediately'.",
+      "meaning_ne_on_tap": "तुरुन्तै"
+    },
+    {
+      "id": 228,
+      "day": 23,
+      "word": "Increasingly",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "इन्-क्री-सिङ्-ली (in-KREE-sing-lee)",
+      "meaning_ne_hi": "बढ्दो रूपमा / तेजी से",
+      "example_sentence": "English is becoming increasingly important.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'increasingly'.",
+      "meaning_ne_on_tap": "बढ्दो रूपमा"
+    },
+    {
+      "id": 229,
+      "day": 23,
+      "word": "Instead",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "इन्-स्टेड (in-STED)",
+      "meaning_ne_hi": "सट्टामा / के बजाय",
+      "example_sentence": "Don't use 'but' every time; use 'however' instead.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'instead'.",
+      "meaning_ne_on_tap": "सट्टामा"
+    },
+    {
+      "id": 230,
+      "day": 23,
+      "word": "Lately",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "लेट-ली (LAYT-lee)",
+      "meaning_ne_hi": "हालसालै / हाल ही में",
+      "example_sentence": "Have you watched any good movies lately?",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'lately'.",
+      "meaning_ne_on_tap": "हालसालै"
+    },
+    {
+      "id": 231,
+      "day": 24,
+      "word": "Mainly",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "मेन-ली (MAYN-lee)",
+      "meaning_ne_hi": "मुख्यतया / मुख्य रूप से",
+      "example_sentence": "I use my phone mainly for learning.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'mainly'.",
+      "meaning_ne_on_tap": "मुख्यतया"
+    },
+    {
+      "id": 232,
+      "day": 24,
+      "word": "Meanwhile",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "मीन्-ह्वाइल (MEEN-hwyl)",
+      "meaning_ne_hi": "यसैबीच / इसी बीच",
+      "example_sentence": "Cook the rice; meanwhile, I will cut the vegetables.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'meanwhile'.",
+      "meaning_ne_on_tap": "यसैबीच"
+    },
+    {
+      "id": 233,
+      "day": 24,
+      "word": "Merely",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "मियर-ली (MEER-lee)",
+      "meaning_ne_hi": "केवल / केवल",
+      "example_sentence": "He is merely a beginner, give him time.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'merely'.",
+      "meaning_ne_on_tap": "केवल"
+    },
+    {
+      "id": 234,
+      "day": 24,
+      "word": "Naturally",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "न्या-च-र-ली (NACH-er-uh-lee)",
+      "meaning_ne_hi": "स्वाभाविक रूपमा / स्वाभाविक रूप से",
+      "example_sentence": "After practice, grammar comes naturally.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'naturally'.",
+      "meaning_ne_on_tap": "स्वाभाविक रूपमा"
+    },
+    {
+      "id": 235,
+      "day": 24,
+      "word": "Nearly",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "नियर-ली (NEER-lee)",
+      "meaning_ne_hi": "लगभग / लगभग",
+      "example_sentence": "It is nearly 8 o'clock.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'nearly'.",
+      "meaning_ne_on_tap": "लगभग"
+    },
+    {
+      "id": 236,
+      "day": 24,
+      "word": "Necessarily",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "ने-स-से-रि-ली (nes-uh-SER-uh-lee)",
+      "meaning_ne_hi": "आवश्यक रूपमा / ज़रूरी नहीं कि",
+      "example_sentence": "Expensive things are not necessarily better.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'necessarily'.",
+      "meaning_ne_on_tap": "आवश्यक रूपमा"
+    },
+    {
+      "id": 237,
+      "day": 24,
+      "word": "Nevertheless",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "ने-भर-द-लेस (nev-er-thuh-LES)",
+      "meaning_ne_hi": "तैपनि / फिर भी",
+      "example_sentence": "The exam was tough; nevertheless, she passed.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'nevertheless'.",
+      "meaning_ne_on_tap": "तैपनि"
+    },
+    {
+      "id": 238,
+      "day": 24,
+      "word": "Normally",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "नोर-म-ली (NOR-muh-lee)",
+      "meaning_ne_hi": "सामान्यतया / सामान्यतः",
+      "example_sentence": "Normally, I wake up at 6 AM.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'normally'.",
+      "meaning_ne_on_tap": "सामान्यतया"
+    },
+    {
+      "id": 239,
+      "day": 24,
+      "word": "Obviously",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "अब्-भि-अस-ली (OB-vee-uhs-lee)",
+      "meaning_ne_hi": "स्पष्ट रूपमा / जाहिर है",
+      "example_sentence": "Obviously, you need to practice speaking aloud.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'obviously'.",
+      "meaning_ne_on_tap": "स्पष्ट रूपमा"
+    },
+    {
+      "id": 240,
+      "day": 24,
+      "word": "Occasionally",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "अ-के-ज-न-ली (uh-KAY-zhuh-nuh-lee)",
+      "meaning_ne_hi": "कहिलेकाहीँ / कभी-कभार",
+      "example_sentence": "I occasionally eat outside on weekends.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'occasionally'.",
+      "meaning_ne_on_tap": "कहिलेकाहीँ"
+    },
+    {
+      "id": 241,
+      "day": 25,
+      "word": "Otherwise",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "अ-दर-वाइज् (UTH-er-wyz)",
+      "meaning_ne_hi": "अन्यथा / अन्यथा",
+      "example_sentence": "Hurry up, otherwise we will miss the bus.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'otherwise'.",
+      "meaning_ne_on_tap": "अन्यथा"
+    },
+    {
+      "id": 242,
+      "day": 25,
+      "word": "Particularly",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "पर-टि-क्यु-लर-ली (per-TIK-yuh-ler-lee)",
+      "meaning_ne_hi": "विशेष गरी / विशेष रूप से",
+      "example_sentence": "I like all fruits, particularly mangoes.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'particularly'.",
+      "meaning_ne_on_tap": "विशेष गरी"
+    },
+    {
+      "id": 243,
+      "day": 25,
+      "word": "Perhaps",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "पर-ह्याप्स (per-HAPS)",
+      "meaning_ne_hi": "सायद / शायद",
+      "example_sentence": "Perhaps we can meet tomorrow evening.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'perhaps'.",
+      "meaning_ne_on_tap": "सायद"
+    },
+    {
+      "id": 244,
+      "day": 25,
+      "word": "Previously",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "प्री-भि-अस-ली (PREE-vee-uhs-lee)",
+      "meaning_ne_hi": "पहिले / पहले",
+      "example_sentence": "She previously worked at a bank.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'previously'.",
+      "meaning_ne_on_tap": "पहिले"
+    },
+    {
+      "id": 245,
+      "day": 25,
+      "word": "Probably",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "प्र-ब-ब्ली (PROB-uh-blee)",
+      "meaning_ne_hi": "सम्भवतः / शायद",
+      "example_sentence": "He will probably call you tonight.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'probably'.",
+      "meaning_ne_on_tap": "सम्भवतः"
+    },
+    {
+      "id": 246,
+      "day": 25,
+      "word": "Rarely",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "रेयर-ली (RAIR-lee)",
+      "meaning_ne_hi": "बिरलै / शायद ही कभी",
+      "example_sentence": "She rarely makes spelling mistakes.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'rarely'.",
+      "meaning_ne_on_tap": "बिरलै"
+    },
+    {
+      "id": 247,
+      "day": 25,
+      "word": "Recently",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "री-सन्ट-ली (REES-uhnt-lee)",
+      "meaning_ne_hi": "भर्खरै / हाल ही में",
+      "example_sentence": "I recently started a 30-day English challenge.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'recently'.",
+      "meaning_ne_on_tap": "भर्खरै"
+    },
+    {
+      "id": 248,
+      "day": 25,
+      "word": "Slightly",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "स्लाइट्-ली (SLYT-lee)",
+      "meaning_ne_hi": "अलिकति / थोड़ा सा",
+      "example_sentence": "Today's weather is slightly warmer.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'slightly'.",
+      "meaning_ne_on_tap": "अलिकति"
+    },
+    {
+      "id": 249,
+      "day": 25,
+      "word": "Therefore",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "देयर-फोर (THAIR-for)",
+      "meaning_ne_hi": "त्यसैले / इसलिए",
+      "example_sentence": "He studied hard; therefore, he succeeded.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'therefore'.",
+      "meaning_ne_on_tap": "त्यसैले"
+    },
+    {
+      "id": 250,
+      "day": 25,
+      "word": "Typically",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "टि-पिक-ली (TIP-i-klee)",
+      "meaning_ne_hi": "सामान्यतया / आमतौर पर",
+      "example_sentence": "A daily lesson typically takes one hour.",
+      "meaning_en": "A key English adverb used in everyday and exam contexts: 'typically'.",
+      "meaning_ne_on_tap": "सामान्यतया"
+    },
+    {
+      "id": 251,
+      "day": 26,
+      "word": "Significant",
+      "tier": "IELTS 6.0+",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "सिग्-नि-फि-कन्ट (sig-NIF-i-kuhnt)",
+      "meaning_ne_hi": "महत्त्वपूर्ण / महत्वपूर्ण",
+      "example_sentence": "There has been a significant rise in digital learning.",
+      "meaning_en": "Important or large enough to be noticed and matter.",
+      "meaning_ne_on_tap": "महत्त्वपूर्ण"
+    },
+    {
+      "id": 252,
+      "day": 26,
+      "word": "Mitigate",
+      "tier": "IELTS 7.0+",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "मिट-इ-गेट (MIT-i-gayt)",
+      "meaning_ne_hi": "कम गर्नु / कम करना",
+      "example_sentence": "Early planning helps mitigate financial risks.",
+      "meaning_en": "To make something harmful, severe, or painful less intense.",
+      "meaning_ne_on_tap": "कम गर्नु"
+    },
+    {
+      "id": 253,
+      "day": 26,
+      "word": "Substantial",
+      "tier": "IELTS 7.0+",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "सब-स्ट्यान्-शल (suhb-STAN-shuhl)",
+      "meaning_ne_hi": "उल्लेखनीय / पर्याप्त",
+      "example_sentence": "She made substantial progress over two months.",
+      "meaning_en": "Large in amount, value, or importance.",
+      "meaning_ne_on_tap": "उल्लेखनीय"
+    },
+    {
+      "id": 254,
+      "day": 26,
+      "word": "Consequently",
+      "tier": "IELTS 6.5+",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "कन्-सि-क्वन्ट-ली (KON-si-kwuhnt-lee)",
+      "meaning_ne_hi": "फलस्वरूप / परिणामस्वरूप",
+      "example_sentence": "Traffic increased; consequently, commute times grew longer.",
+      "meaning_en": "As a result of something that happened earlier.",
+      "meaning_ne_on_tap": "फलस्वरूप"
+    },
+    {
+      "id": 255,
+      "day": 26,
+      "word": "Furthermore",
+      "tier": "IELTS 6.5+",
+      "part_of_speech": "Adverb",
+      "pronunciation_guide": "फर-दर-मोर (FUR-ther-mor)",
+      "meaning_ne_hi": "यसबाहेक / इसके अलावा",
+      "example_sentence": "Daily practice builds vocabulary; furthermore, it boosts confidence.",
+      "meaning_en": "In addition to what has already been said; moreover.",
+      "meaning_ne_on_tap": "यसबाहेक"
+    },
+    {
+      "id": 256,
+      "day": 27,
+      "word": "Alleviate",
+      "tier": "IELTS 7.5+",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "अ-ली-भि-एट (uh-LEE-vee-ayt)",
+      "meaning_ne_hi": "हल्का गर्नु / कम करना",
+      "example_sentence": "Public transport can alleviate urban congestion.",
+      "meaning_en": "To reduce pain, difficulty, or a problem.",
+      "meaning_ne_on_tap": "हल्का गर्नु"
+    },
+    {
+      "id": 257,
+      "word": "Detrimental",
+      "tier": "IELTS 7.5+",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "डे-ट्रि-मेन्-टल (det-ruh-MEN-tl)",
+      "meaning_ne_hi": "हानिकारक / हानिकारक",
+      "example_sentence": "Lack of sleep is detrimental to concentration.",
+      "meaning_en": "Causing harm or damage.",
+      "meaning_ne_on_tap": "हानिकारक",
+      "day": 27
+    },
+    {
+      "id": 258,
+      "day": 27,
+      "word": "Deteriorate",
+      "tier": "IELTS 7.5+",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "डि-टियर-इ-अ-रेट (di-TEER-ee-uh-rayt)",
+      "meaning_ne_hi": "बिग्रँदै जानु / बिगड़ना",
+      "example_sentence": "Road conditions deteriorate rapidly during heavy monsoon rain.",
+      "meaning_en": "To become worse over time.",
+      "meaning_ne_on_tap": "बिग्रँदै जानु"
+    },
+    {
+      "id": 259,
+      "day": 27,
+      "word": "Pragmatic",
+      "tier": "IELTS 7.5+",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "प्र्याग्-म्या-टिक (prag-MAT-ik)",
+      "meaning_ne_hi": "व्यावहारिक / व्यावहारिक",
+      "example_sentence": "Setting a realistic 1-band target is a pragmatic approach.",
+      "meaning_en": "Practical and realistic rather than purely theoretical.",
+      "meaning_ne_on_tap": "व्यावहारिक"
+    },
+    {
+      "id": 260,
+      "day": 27,
+      "word": "Ambiguous",
+      "tier": "IELTS 7.0+",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "एम्-बिग्-यु-अस (am-BIG-yoo-uhs)",
+      "meaning_ne_hi": "अस्पष्ट / अस्पष्ट",
+      "example_sentence": "Avoid ambiguous sentences in formal writing.",
+      "meaning_en": "Unclear or open to more than one interpretation.",
+      "meaning_ne_on_tap": "अस्पष्ट"
+    },
+    {
+      "id": 261,
+      "day": 28,
+      "word": "Comprehend",
+      "tier": "IELTS 6.5+",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "कम्-प्रि-हेन्ड (kom-pri-HEND)",
+      "meaning_ne_hi": "बुझ्नु / समझना",
+      "example_sentence": "Listening to podcasts helps you comprehend natural speech.",
+      "meaning_en": "To understand something completely.",
+      "meaning_ne_on_tap": "बुझ्नु"
+    },
+    {
+      "id": 262,
+      "word": "Exacerbate",
+      "tier": "IELTS 8.0+",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "इग्-ज्या-सर-बेट (ig-ZAS-er-bayt)",
+      "meaning_ne_hi": "अझ बिगार्नु / और बिगाड़ना",
+      "example_sentence": "Ignoring minor grammar errors can exacerbate bad habits.",
+      "meaning_en": "To make a bad situation, problem, or feeling worse.",
+      "meaning_ne_on_tap": "अझ बिगार्नु"
+    },
+    {
+      "id": 263,
+      "word": "Feasible",
+      "tier": "IELTS 7.0+",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "फी-ज-बल (FEE-zuh-buhl)",
+      "meaning_ne_hi": "सम्भव र व्यावहारिक / व्यवहार्य",
+      "example_sentence": "Moving from IELTS 5.0 to 6.0 in one to two months is feasible with daily study.",
+      "meaning_en": "Possible and practical to do easily or conveniently.",
+      "meaning_ne_on_tap": "सम्भव र व्यावहारिक"
+    },
+    {
+      "id": 264,
+      "word": "Fluctuate",
+      "tier": "IELTS 6.5+",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "फ्लक्-चु-एट (FLUK-choo-ayt)",
+      "meaning_ne_hi": "उतारचढाव हुनु / उतार-चढ़ाव होना",
+      "example_sentence": "Prices fluctuate across seasons.",
+      "meaning_en": "To rise and fall irregularly in number or amount.",
+      "meaning_ne_on_tap": "उतारचढाव हुनु"
+    },
+    {
+      "id": 265,
+      "word": "Inherent",
+      "tier": "IELTS 7.5+",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "इन्-हिर-न्ट (in-HEER-uhnt)",
+      "meaning_ne_hi": "अन्तर्निहित / अंतर्निहित",
+      "example_sentence": "Every method has inherent strengths and limitations.",
+      "meaning_en": "Existing as a natural or permanent part of something.",
+      "meaning_ne_on_tap": "अन्तर्निहित"
+    },
+    {
+      "id": 266,
+      "word": "Prevalent",
+      "tier": "IELTS 7.5+",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "प्रे-भ-लन्ट (PREV-uh-luhnt)",
+      "meaning_ne_hi": "व्याप्त / प्रचलित",
+      "example_sentence": "Mobile learning is increasingly prevalent among students.",
+      "meaning_en": "Widespread or common in a particular place or time.",
+      "meaning_ne_on_tap": "व्याप्त"
+    },
+    {
+      "id": 267,
+      "word": "Proliferate",
+      "tier": "IELTS 8.0+",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "प्र-लि-फ-रेट (pro-LIF-uh-rayt)",
+      "meaning_ne_hi": "तीव्र रूपमा फैलिनु / तेजी से बढ़ना",
+      "example_sentence": "Online language tools have proliferated in recent years.",
+      "meaning_en": "To increase rapidly in numbers or spread quickly.",
+      "meaning_ne_on_tap": "तीव्र रूपमा फैलिनु"
+    },
+    {
+      "id": 268,
+      "word": "Substantiate",
+      "tier": "IELTS 8.0+",
+      "part_of_speech": "Verb",
+      "pronunciation_guide": "सब-स्ट्यान्-शी-एट (suhb-STAN-shee-ayt)",
+      "meaning_ne_hi": "प्रमाणसहित पुष्टि गर्नु / प्रमाण से सिद्ध करना",
+      "example_sentence": "Always substantiate your opinion with a clear example.",
+      "meaning_en": "To support a claim or idea with evidence or facts.",
+      "meaning_ne_on_tap": "प्रमाणसहित पुष्टि गर्नु"
+    },
+    {
+      "id": 269,
+      "word": "Unprecedented",
+      "tier": "IELTS 7.5+",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "अन्-प्रेस-इ-डेन्-टेड (un-PRES-uh-den-tid)",
+      "meaning_ne_hi": "अभूतपूर्व / अभूतपूर्व",
+      "example_sentence": "Access to free AI tutors is unprecedented.",
+      "meaning_en": "Never done or known before.",
+      "meaning_ne_on_tap": "अभूतपूर्व"
+    },
+    {
+      "id": 270,
+      "word": "Ubiquitous",
+      "tier": "IELTS 8.0+",
+      "part_of_speech": "Adjective",
+      "pronunciation_guide": "यु-बिक्-वि-टस (yoo-BIK-wi-tuhs)",
+      "meaning_ne_hi": "सर्वव्यापी / सर्वव्यापी",
+      "example_sentence": "Smartphones have become ubiquitous in daily life.",
+      "meaning_en": "Present, appearing, or found everywhere.",
+      "meaning_ne_on_tap": "सर्वव्यापी"
+    }
+  ],
+  "exercises_and_quizzes": [
+    {
+      "id": "q_1",
+      "category": "Parts of Speech",
+      "type": "MCQ",
+      "question": "In the sentence 'She speaks English clearly', what part of speech is 'clearly'?",
+      "options": [
+        "Noun",
+        "Adjective",
+        "Adverb",
+        "Verb"
+      ],
+      "correct_index": 2,
+      "explanation": "'Clearly' ends in -ly and describes HOW she speaks (a verb), so it is an Adverb."
+    },
+    {
+      "id": "q_2",
+      "category": "Parts of Speech",
+      "type": "MCQ",
+      "question": "Which article should go before the word 'honest' in 'He is ___ honest man'?",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "correct_index": 1,
+      "explanation": "The 'h' in honest is silent, so the word starts with a vowel sound ('o'). Therefore, use 'an'."
+    },
+    {
+      "id": "q_3",
+      "category": "Tenses - Simple Present vs Continuous",
+      "type": "MCQ",
+      "question": "Listen! Someone ________ at the door right now.",
+      "options": [
+        "knocks",
+        "knocked",
+        "is knocking",
+        "have knocked"
+      ],
+      "correct_index": 2,
+      "explanation": "'Listen!' and 'right now' show an action happening at this exact second -> Present Continuous (is knocking)."
+    },
+    {
+      "id": "q_4",
+      "category": "Tenses - Simple Past Trap",
+      "type": "Error_Correction",
+      "question": "Find and fix the mistake: 'Did you went to the market yesterday?'",
+      "options": [
+        "Did you go to the market yesterday?",
+        "Did you gone to the market yesterday?",
+        "Do you went to the market yesterday?",
+        "Did you going to the market yesterday?"
+      ],
+      "correct_index": 0,
+      "explanation": "After 'Did', ALWAYS use the base form (V1) of the verb ('go', never 'went')."
+    },
+    {
+      "id": "q_5",
+      "category": "Tenses - Present Perfect vs Simple Past",
+      "type": "MCQ",
+      "question": "I ________ my task, so I can relax now.",
+      "options": [
+        "have completed",
+        "completed yesterday",
+        "completing",
+        "am complete"
+      ],
+      "correct_index": 0,
+      "explanation": "The past action affects the present ('so I can relax now') with no specific past timestamp -> Present Perfect (have completed)."
+    },
+    {
+      "id": "q_6",
+      "category": "Tenses - Present Perfect Trap",
+      "type": "Error_Correction",
+      "question": "Fix the error: 'I have visited Pokhara last year.'",
+      "options": [
+        "I visited Pokhara last year.",
+        "I has visited Pokhara last year.",
+        "I have visit Pokhara last year.",
+        "I am visited Pokhara last year."
+      ],
+      "correct_index": 0,
+      "explanation": "'Last year' is a finished past time. Never use 'have/has' with finished time words like yesterday or last year."
+    },
+    {
+      "id": "q_7",
+      "category": "Nepali/Hindi Speaker Pronunciation Trap",
+      "type": "MCQ",
+      "question": "How should you pronounce the word 'Vegetable' correctly?",
+      "options": [
+        "भे-जि-टे-बल (Ve-ji-tay-bul)",
+        "भेज-ट-बल (VEJ-tuh-buhl)",
+        "भे-गे-टे-बल",
+        "वि-जि-टे-बल"
+      ],
+      "correct_index": 1,
+      "explanation": "Vegetable has 3 syllables, not 4! Stress the first syllable 'VEJ' and whisper 'tuh-buhl'."
+    },
+    {
+      "id": "q_8",
+      "category": "Nepali/Hindi Speaker Pronunciation Trap",
+      "type": "MCQ",
+      "question": "What is the correct mouth position for the letter 'W' in 'Water'?",
+      "options": [
+        "Touch top teeth to bottom lip",
+        "Make a tight round 'O' with lips (like blowing a kiss) without teeth touching lips",
+        "Press tongue against the roof of the mouth",
+        "Say 'Bh' with both lips"
+      ],
+      "correct_index": 1,
+      "explanation": "V uses teeth + bottom lip; W uses rounded lips without teeth."
+    },
+    {
+      "id": "q_9",
+      "category": "Modal Verbs",
+      "type": "MCQ",
+      "question": "Which sentence is polite and grammatically correct?",
+      "options": [
+        "Could you to clarify this point?",
+        "Could you clarifying this point?",
+        "Could you clarify this point?",
+        "You should to clarify this point."
+      ],
+      "correct_index": 2,
+      "explanation": "Modal verbs (can, could, should, must) are ALWAYS followed by the base verb without 'to'."
+    },
+    {
+      "id": "q_10",
+      "category": "Connectors & Fluency",
+      "type": "MCQ",
+      "question": "He practiced every single day; ________, he became fluent in one month.",
+      "options": [
+        "although",
+        "however",
+        "therefore",
+        "despite"
+      ],
+      "correct_index": 2,
+      "explanation": "'Therefore' means 'त्यसैले / इसलिए' and shows the result of his daily practice."
+    },
+    {
+      "id": "q_11",
+      "category": "Prepositions",
+      "type": "MCQ",
+      "question": "Our English session starts ________ 7:00 AM ________ Monday.",
+      "options": [
+        "in / on",
+        "at / on",
+        "on / at",
+        "at / in"
+      ],
+      "correct_index": 1,
+      "explanation": "Use 'AT' for exact clock time (at 7:00 AM) and 'ON' for days of the week (on Monday)."
+    },
+    {
+      "id": "q_12",
+      "category": "First Conditional",
+      "type": "MCQ",
+      "question": "If it ________ tomorrow, we will cancel the outdoor meeting.",
+      "options": [
+        "will rain",
+        "rained",
+        "rains",
+        "raining"
+      ],
+      "correct_index": 2,
+      "explanation": "In First Conditional sentences, use Simple Present ('rains') after 'If', and 'will + verb' in the second half."
+    },
+    {
+      "id": "q_ielts_1",
+      "category": "IELTS Band 6.0 -> 7.0 Upgrade",
+      "type": "MCQ",
+      "question": "Which sentence upgrades 'Many people think online learning is good' to a Band 7+ style?",
+      "options": [
+        "Many people think online learning is very good.",
+        "A growing number of learners regard online study as an effective and flexible option.",
+        "Online learning is good because people say so.",
+        "Many people are thinking online learning good."
+      ],
+      "correct_index": 1,
+      "explanation": "'A growing number of learners', 'regard ... as', and 'effective and flexible option' upgrade vocabulary and precision."
+    },
+    {
+      "id": "q_ielts_2",
+      "category": "IELTS Band 7.0 -> 8.0 Upgrade",
+      "type": "MCQ",
+      "question": "Choose the most accurate Band 8 sentence for Task 2:",
+      "options": [
+        "Although daily practice requires discipline, it yields substantial gains in fluency within a month.",
+        "Although daily practice requires discipline, but it yields substantial gains.",
+        "Daily practice requires discipline, although it is yielding gains.",
+        "Despite daily practice requires discipline, it yields gains."
+      ],
+      "correct_index": 0,
+      "explanation": "Never pair 'Although' with 'but' in the same clause pair, and use 'yields substantial gains' for Band 8 lexical quality."
+    },
+    {
+      "id": "q_ielts_3",
+      "category": "IELTS / PTE Grammar Precision",
+      "type": "Error_Correction",
+      "question": "Fix the error: 'The number of students who wants to improve their IELTS score are increasing.'",
+      "options": [
+        "The number of students who want to improve their IELTS score is increasing.",
+        "The number of students who wants to improve their IELTS score are increase.",
+        "The number of students who wanting to improve their IELTS score is increasing.",
+        "The number of students who want to improve their IELTS score were increasing."
+      ],
+      "correct_index": 0,
+      "explanation": "'The number of + plural noun' takes a singular verb ('is increasing'), while the relative pronoun 'who' refers to 'students' ('want')."
+    }
+  ],
+  "abcd_phonics_basics": [
+    {
+      "letter": "A",
+      "phonetic": "ए / अ (ay / ae)",
+      "bridge": "Apple (एप्पल), Able (एबल)",
+      "tip": "Short A is wide like ए in Cat; Long A sounds like एइ in Name."
+    },
+    {
+      "letter": "B",
+      "phonetic": "ब (b)",
+      "bridge": "Book (बुक), Benefit (बेनिफिट)",
+      "tip": "Press both lips gently together and release with voice."
+    },
+    {
+      "letter": "C",
+      "phonetic": "क / स (k / s)",
+      "bridge": "Cat (क्याट), City (सिटी)",
+      "tip": "Before e, i, y it sounds like S (City); elsewhere like K (Calm)."
+    },
+    {
+      "letter": "D",
+      "phonetic": "ड (d)",
+      "bridge": "Day (डे), Deadline (डेडलाइन)",
+      "tip": "Touch tongue tip behind upper teeth ridge, softer than hard Nepali ड."
+    },
+    {
+      "letter": "E",
+      "phonetic": "इ / ए (ee / eh)",
+      "bridge": "Egg (एग), Efficient (इफिशन्ट)",
+      "tip": "Silent at word end (Hope = होप), makes earlier vowel long."
+    },
+    {
+      "letter": "F",
+      "phonetic": "फ़ (f)",
+      "bridge": "Fan (फ्यान), Fast (फास्ट)",
+      "tip": "Upper teeth lightly touch lower lip and blow air (never both lips)."
+    },
+    {
+      "letter": "G",
+      "phonetic": "ग / ज (g / j)",
+      "bridge": "Goal (गोल), Gentle (जेन्टल)",
+      "tip": "Hard G in Goal; soft J sound before e, i, y in General."
+    },
+    {
+      "letter": "H",
+      "phonetic": "ह (h)",
+      "bridge": "Habit (ह्याबिट), Honest (अनेस्ट)",
+      "tip": "Soft breathy H; silent in Honest and Hour."
+    },
+    {
+      "letter": "I",
+      "phonetic": "इ / आइ (ih / eye)",
+      "bridge": "In (इन), Idea (आइडिया)",
+      "tip": "Short I in Sit; Long I sounds like आइ in Time."
+    },
+    {
+      "letter": "J",
+      "phonetic": "ज (j)",
+      "bridge": "Job (जब), Journey (जर्नी)",
+      "tip": "Tongue touches roof of mouth cleanly (unlike buzzing Z)."
+    },
+    {
+      "letter": "K",
+      "phonetic": "क (k)",
+      "bridge": "Keep (कीप), Knowledge (नलेज)",
+      "tip": "Silent when followed by N at start of word (Know, Knife)."
+    },
+    {
+      "letter": "L",
+      "phonetic": "ल (l)",
+      "bridge": "Learn (लर्न), Calm (काम)",
+      "tip": "Clear L at start; often silent in Calm, Half, Walk, Talk."
+    },
+    {
+      "letter": "M",
+      "phonetic": "म (m)",
+      "bridge": "Method (मेथड), Mistake (मिस्टेक)",
+      "tip": "Close both lips humming gently through the nose."
+    },
+    {
+      "letter": "N",
+      "phonetic": "न (n)",
+      "bridge": "Name (नेम), Natural (न्याचुरल)",
+      "tip": "Tongue tip on upper ridge; silent after M at word end (Autumn)."
+    },
+    {
+      "letter": "O",
+      "phonetic": "अ / ओ (aw / oh)",
+      "bridge": "Office (अफिस), Option (अप्शन)",
+      "tip": "Open rounded vowel; Long O sounds like ओ in Goal."
+    },
+    {
+      "letter": "P",
+      "phonetic": "प (p)",
+      "bridge": "Plan (प्लान), Phone (फोन)",
+      "tip": "Light puff of air; PH together sounds like F (Phone, Photo)."
+    },
+    {
+      "letter": "Q",
+      "phonetic": "क्व (kw)",
+      "bridge": "Quality (क्वालिटी), Question (क्वेश्चन)",
+      "tip": "Almost always paired with U to make KW sound."
+    },
+    {
+      "letter": "R",
+      "phonetic": "र (r)",
+      "bridge": "Result (रिजल्ट), Reliable (रिलायबल)",
+      "tip": "Curl tongue slightly back without tapping the roof."
+    },
+    {
+      "letter": "S",
+      "phonetic": "स (s)",
+      "bridge": "Skill (स्किल), School (स्कूल)",
+      "tip": "Start directly with hiss; never add इ before S clusters."
+    },
+    {
+      "letter": "T",
+      "phonetic": "ट (t)",
+      "bridge": "Task (टास्क), Time (टाइम)",
+      "tip": "Crisp air puff; TH has its own tongue-between-teeth air sound."
+    },
+    {
+      "letter": "U",
+      "phonetic": "अ / यू (uh / yoo)",
+      "bridge": "Up (अप), University (युनिभर्सिटी)",
+      "tip": "Use A before U words starting with यू sound (A university)."
+    },
+    {
+      "letter": "V",
+      "phonetic": "व/भ (v)",
+      "bridge": "Value (भ्यालू), Very (भेरी)",
+      "tip": "Upper teeth bite lower lip gently and vibrate."
+    },
+    {
+      "letter": "W",
+      "phonetic": "उ-अ (w)",
+      "bridge": "Water (वाटर), Work (वर्क)",
+      "tip": "Round lips like a whistle; teeth must NOT touch lower lip."
+    },
+    {
+      "letter": "X",
+      "phonetic": "क्स / ग्ज़ (ks / gz)",
+      "bridge": "Exact (इग्ज्याक्ट), Box (बक्स)",
+      "tip": "Sounds like KS in Box, GZ in Exam/Exact."
+    },
+    {
+      "letter": "Y",
+      "phonetic": "य / आइ (y / eye)",
+      "bridge": "Yes (यस), Why (ह्वाइ)",
+      "tip": "Consonant Y at start; vowel sound at end (City = ई, Fly = आइ)."
+    },
+    {
+      "letter": "Z",
+      "phonetic": "ज़ (z)",
+      "bridge": "Zero (ज़ीरो), Zoo (ज़ू)",
+      "tip": "Buzz like a bee with teeth closed, distinct from J."
+    }
+  ],
+  "ielts_band_upgrades": [
+    {
+      "id": "up_1",
+      "band_jump": "Band 5.0 -> 6.5",
+      "category": "Opinion & Hedging",
+      "basic_sentence": "I think smartphones are very bad for students.",
+      "upgraded_sentence": "In my view, excessive smartphone use can undermine students concentration.",
+      "why_it_scores_higher": "Replaces vague good/bad with precise verb undermine and hedged modal can."
+    },
+    {
+      "id": "up_2",
+      "band_jump": "Band 6.0 -> 7.5",
+      "category": "Cause & Effect",
+      "basic_sentence": "Many cars cause pollution, so cities are dirty.",
+      "upgraded_sentence": "Heavy reliance on private vehicles exacerbates urban air pollution, thereby degrading living standards.",
+      "why_it_scores_higher": "Uses Band 7.5+ verb exacerbates and participle clause thereby degrading."
+    },
+    {
+      "id": "up_3",
+      "band_jump": "Band 6.0 -> 7.0",
+      "category": "Task 1 Trend Language",
+      "basic_sentence": "Internet users went up a lot from 2015 to 2024.",
+      "upgraded_sentence": "Internet adoption experienced a substantial surge between 2015 and 2024.",
+      "why_it_scores_higher": "Noun phrase substantial surge replaces informal went up a lot."
+    },
+    {
+      "id": "up_4",
+      "band_jump": "Band 6.5 -> 8.0",
+      "category": "Concession & Contrast",
+      "basic_sentence": "Online learning is cheap, but some students feel lonely.",
+      "upgraded_sentence": "Although online education substantially lowers tuition costs, it may inadvertently foster social isolation.",
+      "why_it_scores_higher": "Complex subordination with Although + precise collocation foster social isolation."
+    },
+    {
+      "id": "up_5",
+      "band_jump": "Band 7.0 -> 8.0",
+      "category": "Inversion for Emphasis",
+      "basic_sentence": "We have never seen such fast AI growth.",
+      "upgraded_sentence": "Seldom have societies witnessed such rapid technological proliferation.",
+      "why_it_scores_higher": "Negative adverb inversion (Seldom have...) demonstrates Band 8 grammatical range."
+    },
+    {
+      "id": "up_6",
+      "band_jump": "Band 6.5 -> 7.5",
+      "category": "PTE / IELTS Academic Framing",
+      "basic_sentence": "Governments should spend more money on buses.",
+      "upgraded_sentence": "Policymakers ought to prioritize investment in reliable public transit infrastructure.",
+      "why_it_scores_higher": "Formal noun Policymakers + collocation prioritize investment."
+    },
+    {
+      "id": "up_7",
+      "band_jump": "Band 6.0 -> 7.5",
+      "category": "Speaking Part 3 Nuance",
+      "basic_sentence": "Yes, old people and young people are different.",
+      "upgraded_sentence": "Undoubtedly, a pronounced generational divide exists, particularly regarding digital literacy.",
+      "why_it_scores_higher": "Natural discourse marker Undoubtedly + precise noun phrase generational divide."
+    },
+    {
+      "id": "up_8",
+      "band_jump": "Band 7.0 -> 8.0",
+      "category": "Balanced Evaluation",
+      "basic_sentence": "Both sides have good points.",
+      "upgraded_sentence": "While remote work offers unprecedented flexibility, its long-term impact on mentorship warrants careful scrutiny.",
+      "why_it_scores_higher": "Balances two nuanced clauses with high-precision academic verbs."
+    }
+  ],
+  "speaking_prompts": [
+    {
+      "prompt_id": "spk_1",
+      "tier_id": "T1_ABCD_BASIC",
+      "band_label": "A1 Survival",
+      "category": "Self Introduction",
+      "prompt_text": "Introduce yourself in 3 to 4 clear sentences: your name, where you live, your work or study, and your English goal.",
+      "follow_up_tips": "Use SVO order (Subject + Verb + Object) and keep V vs W clear in live and work.",
+      "model_answer": "Hello, my name is Aarav. I live in Kathmandu and I work as a technician. I am learning English every day because I want to improve my career opportunities.",
+      "target_keywords": [
+        "name",
+        "live",
+        "work",
+        "english",
+        "learn",
+        "goal",
+        "every",
+        "day"
+      ],
+      "fluency_checklist": [
+        "Used Subject + Verb + Object order",
+        "Pronounced V in live and W in work clearly",
+        "Spoke without long pauses"
+      ]
+    },
+    {
+      "prompt_id": "spk_2",
+      "tier_id": "T1_ABCD_BASIC",
+      "band_label": "A1-A2 Routine",
+      "category": "Daily Routine",
+      "prompt_text": "Describe your typical morning routine from waking up until starting work or study.",
+      "follow_up_tips": "Use Simple Present tense (I wake up, I drink, I review) and sequence words (First, Then, After that).",
+      "model_answer": "Normally, I wake up at six in the morning. First, I drink warm water and exercise for twenty minutes. Then I eat breakfast and review ten English vocabulary words before leaving home.",
+      "target_keywords": [
+        "wake",
+        "morning",
+        "drink",
+        "breakfast",
+        "vocabulary",
+        "before",
+        "normally"
+      ],
+      "fluency_checklist": [
+        "Used Simple Present accurately",
+        "Included time/sequence connectors",
+        "Pronounced S-clusters cleanly without extra vowel"
+      ]
+    },
+    {
+      "prompt_id": "spk_3",
+      "tier_id": "T2_PRE_INTERMEDIATE",
+      "band_label": "IELTS 4.5 - 5.0",
+      "category": "Past Experience",
+      "prompt_text": "Talk about something helpful you did last weekend or recently with family or friends.",
+      "follow_up_tips": "Use Simple Past (went, helped, cooked, discussed) consistently—avoid switching back to present tense.",
+      "model_answer": "Last weekend, I visited my grandparents and helped them organize their garden. In the afternoon, we cooked a traditional meal together and discussed our plans for the upcoming festival.",
+      "target_keywords": [
+        "weekend",
+        "visited",
+        "helped",
+        "discussed",
+        "together",
+        "afternoon"
+      ],
+      "fluency_checklist": [
+        "Kept verbs in Simple Past (-ed / irregular)",
+        "Spoke for at least 30 seconds steadily",
+        "Used clear past time markers"
+      ]
+    },
+    {
+      "prompt_id": "spk_4",
+      "tier_id": "T2_PRE_INTERMEDIATE",
+      "band_label": "IELTS 5.0 - 5.5",
+      "category": "Workplace & Goals",
+      "prompt_text": "Explain a skill you are currently developing and why it matters for your future.",
+      "follow_up_tips": "Combine Present Continuous (I am improving) with Future Going to (I am going to apply).",
+      "model_answer": "Currently, I am improving my spoken English and communication skills. I practice for one hour daily because I am going to apply for an international role next year, and strong confidence is essential.",
+      "target_keywords": [
+        "currently",
+        "improving",
+        "practice",
+        "essential",
+        "confidence",
+        "future"
+      ],
+      "fluency_checklist": [
+        "Used Present Continuous for ongoing progress",
+        "Connected reason with because",
+        "Stressed key content words"
+      ]
+    },
+    {
+      "prompt_id": "spk_5",
+      "tier_id": "T3_INTERMEDIATE_IELTS6",
+      "band_label": "IELTS Part 1 (6.0 - 6.5)",
+      "category": "Hometown & Environment",
+      "prompt_text": "What do you appreciate most about your hometown, and what is one challenge it faces today?",
+      "follow_up_tips": "Pair a positive point with a contrasting connector (However, Although) to reach Band 6.5 coherence.",
+      "model_answer": "What I appreciate most about my hometown is the strong sense of community and the surrounding hills. However, rapid urbanization has created substantial traffic congestion, which authorities are gradually trying to mitigate.",
+      "target_keywords": [
+        "appreciate",
+        "community",
+        "however",
+        "traffic",
+        "substantial",
+        "mitigate"
+      ],
+      "fluency_checklist": [
+        "Used contrast connector (However / Although)",
+        "Included at least two Band 6+ words",
+        "Maintained natural pace"
+      ]
+    },
+    {
+      "prompt_id": "spk_6",
+      "tier_id": "T3_INTERMEDIATE_IELTS6",
+      "band_label": "IELTS Part 2 Cue Card (6.5 - 7.0)",
+      "category": "Memorable Learning Moment",
+      "prompt_text": "Describe a difficult skill or subject you learned successfully. Say what it was, how you practiced, and how you felt afterward.",
+      "follow_up_tips": "Aim for 45–60 seconds: set the background (Past Continuous), explain your strategy, and conclude with Present Perfect impact.",
+      "model_answer": "Two years ago, I struggled to speak English fluently in meetings because I was constantly translating in my head. Instead of memorizing isolated rules, I adopted a consistent daily routine of shadowing audio and speaking aloud. Eventually, my hesitation decreased significantly, and I have gained enough confidence to present ideas clearly.",
+      "target_keywords": [
+        "struggled",
+        "consistently",
+        "routine",
+        "eventually",
+        "significantly",
+        "confidence",
+        "fluently"
+      ],
+      "fluency_checklist": [
+        "Covered all 3 cue card points",
+        "Used Past + Present Perfect transition",
+        "Avoided repetitive fillers (um, actually)"
+      ]
+    },
+    {
+      "prompt_id": "spk_7",
+      "tier_id": "T4_UPPER_IELTS7_8",
+      "band_label": "IELTS Part 3 (7.5 - 8.0)",
+      "category": "Technology & Education",
+      "prompt_text": "To what extent can mobile apps replace traditional classroom teachers in language learning?",
+      "follow_up_tips": "Use Band 8 hedging (tend to, provided that, to a large extent) and balanced evaluation rather than absolute claims.",
+      "model_answer": "While mobile platforms have become ubiquitous and offer unprecedented flexibility for daily drills, they cannot entirely substitute human mentorship. Apps excel at mitigating vocabulary gaps; nevertheless, nuanced cultural feedback and spontaneous debate still thrive in guided classrooms.",
+      "target_keywords": [
+        "ubiquitous",
+        "unprecedented",
+        "flexibility",
+        "nevertheless",
+        "mitigating",
+        "spontaneous",
+        "mentorship"
+      ],
+      "fluency_checklist": [
+        "Used balanced concession (While / Nevertheless)",
+        "Avoided overgeneralization via hedging",
+        "Delivered Band 7.5–8.0 collocations naturally"
+      ]
+    },
+    {
+      "prompt_id": "spk_8",
+      "tier_id": "T4_UPPER_IELTS7_8",
+      "band_label": "PTE Read Aloud (65 - 79+)",
+      "category": "Academic Fluency & Intonation",
+      "prompt_text": "Read this academic sentence aloud with crisp consonant endings and natural pausing at commas: Global urbanization has accelerated dramatically; consequently, municipalities must substantiate infrastructure budgets to prevent essential services from deteriorating.",
+      "follow_up_tips": "Pause briefly at the semicolon, stress dramatic-ALLY and con-SEQUENT-ly, and articulate final -s and -ed clearly.",
+      "model_answer": "Global urbanization has accelerated dramatically; consequently, municipalities must substantiate infrastructure budgets to prevent essential services from deteriorating.",
+      "target_keywords": [
+        "global",
+        "urbanization",
+        "accelerated",
+        "consequently",
+        "substantiate",
+        "infrastructure",
+        "deteriorating"
+      ],
+      "fluency_checklist": [
+        "Paused smoothly at punctuation",
+        "Articulated final consonants (-s, -ed, -t)",
+        "Maintained steady rhythm without rushing"
+      ]
+    }
+  ]
+}
